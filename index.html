@@ -1,0 +1,5292 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07100d">
+  <title>Омск — Новогодняя столица России 2027</title>
+  <style>
+    :root {
+      --night: #050b09;
+      --deep: #091712;
+      --pine: #10261c;
+      --pine2: #173426;
+      --gold: #e8c982;
+      --gold2: #b99250;
+      --cream: #f5ead1;
+      --muted: #b4b2a5;
+      --red: #8d171b;
+      --red2: #a9272b;
+      --line: #d8bd7d4a;
+      --hero: url("assets/embedded/inline-9a44134407ce86.jpg");
+      --fair: url("assets/embedded/inline-aa11a7bd7bf46e.jpg");
+      --workshop: url("assets/embedded/inline-3f40193e36ce5f.jpg");
+      --theatre: url("assets/embedded/inline-f878df6e31d39b.jpg");
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: Roboto, sans-serif
+    }
+
+    * {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth
+    }
+
+    body {
+      margin: 0;
+      background: var(--night);
+      color: var(--cream);
+      font-family: var(--sans);
+      overflow-x: hidden
+    }
+
+    body:before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background: radial-gradient(ellipse at 50% 10%, #17322245, transparent 55%), radial-gradient(ellipse at 90% 85%, #17372430, transparent 45%), linear-gradient(180deg, #07100d, #030806)
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none
+    }
+
+    button {
+      font: inherit
+    }
+
+    img {
+      display: block;
+      max-width: 100%
+    }
+
+    .shell {
+      width: min(1180px, calc(100% - 72px));
+      margin: auto
+    }
+
+    .gold {
+      color: var(--gold)
+    }
+
+    .tiny-label {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      text-transform: uppercase;
+      letter-spacing: .23em;
+      color: #c6ae77;
+      font-size: 10px;
+      font-weight: 800
+    }
+
+    .tiny-label:before,
+    .tiny-label:after {
+      content: "";
+      height: 1px;
+      width: 26px;
+      background: linear-gradient(90deg, transparent, #b99a5e)
+    }
+
+    .tiny-label:after {
+      transform: rotate(180deg)
+    }
+
+    .ornate-title {
+      font-family: var(--serif);
+      font-weight: 500;
+      line-height: .98;
+      letter-spacing: .035em;
+      text-transform: uppercase;
+      color: var(--gold);
+      text-shadow: 0 2px 22px #dcbf6e25
+    }
+
+    .eyebrow {
+      color: #dfc988;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .23em
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      border: 1px solid #ddc47e;
+      background: linear-gradient(135deg, #9b2527, #6e1016);
+      color: #fff4df;
+      border-radius: 3px;
+      padding: 16px 24px;
+      min-height: 50px;
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      box-shadow: 0 8px 28px #0008, inset 0 1px #f1d08b4a;
+      transition: .25s;
+      cursor: pointer
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 12px 30px #000a, 0 0 24px #cda85130
+    }
+
+    .btn .arrow {
+      font-size: 17px;
+      color: var(--gold)
+    }
+
+    .btn-ghost {
+      background: #07120de0;
+      border-color: #d6bf875c
+    }
+
+    .ornament {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 15px;
+      color: #c2a568;
+      margin: 36px auto
+    }
+
+    .ornament:before,
+    .ornament:after {
+      content: "";
+      width: min(170px, 20vw);
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #ab8d50, transparent)
+    }
+
+    .ornament span {
+      font-size: 19px;
+      text-shadow: 0 0 16px #edcf7d
+    }
+
+    /* header and lights */
+    .site-head {
+      position: absolute;
+      z-index: 20;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 86px;
+      display: flex;
+      align-items: center
+    }
+
+    .head-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 235px
+    }
+
+    .brand-copy {
+      font-family: var(--serif);
+      font-size: 13px;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+      line-height: 1.15
+    }
+
+    .brand-copy small {
+      display: block;
+      font: 700 8px var(--sans);
+      letter-spacing: .18em;
+      color: #bca76d;
+      margin-top: 4px
+    }
+
+    .nav {
+      display: flex;
+      gap: 30px;
+      align-items: center;
+      color: #ded9ca;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .14em
+    }
+
+    .nav a {
+      opacity: .82;
+      transition: .2s
+    }
+
+    .nav a:hover {
+      color: var(--gold);
+      opacity: 1
+    }
+
+    .nav a.menu-buy,
+    .nav a.menu-buy.active {
+      color: #bca76d;
+      opacity: 1;
+      text-decoration: none;
+      text-shadow: 0 0 6px #e8c982aa, 0 0 14px #e8c98266;
+      transition: color .2s, text-shadow .2s
+    }
+
+    .nav a.menu-buy:hover,
+    .nav a.menu-buy:focus-visible {
+      color: #e8c982;
+      text-decoration: none;
+      text-shadow: 0 0 8px #e8c982, 0 0 18px #e8c982aa
+    }
+
+    #ticketForm {scroll-margin-top: 92px}
+
+    .garland {
+      position: fixed;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 42px;
+      z-index: 45;
+      pointer-events: none;
+      overflow: hidden
+    }
+
+    .garland:before {
+      content: "";
+      position: absolute;
+      top: -12px;
+      left: -2%;
+      right: -2%;
+      height: 35px;
+      border-bottom: 1px solid #806b3c;
+      border-radius: 50%
+    }
+
+    .bulb {
+      position: absolute;
+      top: 16px;
+      left: var(--x);
+      width: 7px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--color);
+      box-shadow: 0 0 10px 3px color-mix(in srgb, var(--color) 68%, transparent);
+      animation: twinkle var(--speed) ease-in-out infinite alternate;
+      animation-delay: var(--delay)
+    }
+
+    @keyframes twinkle {
+      to {
+        opacity: .36;
+        filter: brightness(.7);
+        transform: scale(.76)
+      }
+    }
+
+    /* hero */
+    .hero {
+      position: relative;
+      min-height: 760px;
+      display: flex;
+      align-items: center;
+      background-image: linear-gradient(90deg, rgba(4, 9, 8, .04) 0%, rgba(4, 9, 8, .05) 35%, rgba(3, 9, 7, .62) 58%, rgba(3, 8, 7, .91) 100%), linear-gradient(0deg, #06100c 0%, transparent 22%, transparent 70%, #050b09a3 100%), var(--hero);
+      background-size: cover;
+      background-position: center center;
+      border-bottom: 1px solid #b99a5740
+    }
+
+    .hero:after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(90deg, transparent 55%, #06110b14), radial-gradient(ellipse at 85% 52%, transparent 0%, #02070430 70%)
+    }
+
+    .hero-content {
+      width: min(1180px, calc(100% - 72px));
+      margin: 86px auto 0;
+      display: flex;
+      justify-content: flex-end;
+      position: relative;
+      z-index: 2
+    }
+
+    .hero-copy {
+      width: 51%;
+      max-width: 590px;
+      padding: 30px 0 55px
+    }
+
+    .hero-copy .eyebrow {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      gap: 13px;
+      margin-bottom: 20px
+    }
+
+    .hero-copy .eyebrow:before {
+      display: none
+    }
+
+    .hero h1 {
+      font-size: clamp(42px, 5.2vw, 70px);
+      margin: 0 0 19px
+    }
+
+    .hero h1>.subline {
+      display: block;
+      font-style: italic;
+      font-size: .48em;
+      line-height: 1.2;
+      color: #f7e8c2;
+      text-transform: none;
+      letter-spacing: -.015em;
+      margin-top: 10px
+    }
+
+    .hero-description {
+      font-size: 15px;
+      line-height: 1.8;
+      color: #e6dfce;
+      max-width: 420px;
+      margin: 0 0 28px
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap
+    }
+
+    .hero-meta {
+      margin-top: 27px;
+      display: flex;
+      gap: 20px;
+      align-items: center;
+      color: #b8b39f;
+      font-size: 10px;
+      letter-spacing: .09em;
+      text-transform: uppercase
+    }
+
+    .meta-dot {
+      width: 4px;
+      height: 4px;
+      border-radius: 50%;
+      background: var(--gold)
+    }
+
+    .hero-scroll {
+      position: absolute;
+      z-index: 3;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      color: #c4b277;
+      text-transform: uppercase;
+      font-size: 8px;
+      letter-spacing: .25em
+    }
+
+    .scroll-line {
+      height: 31px;
+      width: 1px;
+      background: linear-gradient(var(--gold), transparent);
+      animation: scrollpulse 1.8s infinite
+    }
+
+    @keyframes scrollpulse {
+      50% {
+        opacity: .3;
+        transform: scaleY(.7);
+        transform-origin: top
+      }
+    }
+
+    /* intro */
+    .intro {
+      padding: 86px 0 50px;
+      text-align: center;
+      position: relative
+    }
+
+    .intro .ornate-title {
+      font-size: clamp(33px, 4.2vw, 52px);
+      margin: 18px auto 16px;
+      max-width: 760px
+    }
+
+    .intro-lead {
+      max-width: 610px;
+      margin: 0 auto;
+      color: #c4c0b2;
+      font-family: var(--serif);
+      font-size: 17px;
+      line-height: 1.75
+    }
+
+    .intro-cards {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+      margin: 45px auto 0;
+      max-width: 990px;
+      text-align: left
+    }
+
+    .intro-card {
+      position: relative;
+      border: 1px solid #ad955d52;
+      background: linear-gradient(145deg, #163223eb, #0a1510eb);
+      padding: 22px 21px 23px;
+      min-height: 153px;
+      box-shadow: 0 15px 35px #0005
+    }
+
+    .intro-card:before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0;
+      width: 38px;
+      height: 1px;
+      background: var(--gold)
+    }
+
+    .intro-card .num {
+      font: italic 23px var(--serif);
+      color: #bca264
+    }
+
+    .intro-card h3 {
+      font: 500 16px var(--serif);
+      color: #e7d8ad;
+      letter-spacing: .06em;
+      margin: 10px 0 8px;
+      text-transform: uppercase
+    }
+
+    .intro-card p {
+      margin: 0;
+      color: #aead9f;
+      font-size: 11px;
+      line-height: 1.65
+    }
+
+    /* image story */
+    .story {
+      position: relative;
+      padding: 80px 0;
+      background-color: #0a1b12;
+      background-image: radial-gradient(ellipse at 78% 45%, #1637245c, transparent 56%), linear-gradient(90deg, #07140d, #0b1b12 50%, #07140d);
+      background-position: center;
+      background-size: cover;
+      background-attachment: scroll;
+      border-top: 1px solid #c1a46130;
+      border-bottom: 1px solid #c1a46130
+    }
+
+    .story-grid {
+      display: grid;
+      grid-template-columns: 1.03fr .97fr;
+      align-items: center;
+      gap: 70px
+    }
+
+    .story-photo {
+      position: relative;
+      min-height: 445px;
+      overflow: hidden;
+      border: 1px solid #d4b66b77;
+      box-shadow: 0 25px 60px #0009
+    }
+
+    .story-photo img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: saturate(.84)
+    }
+
+    .story-photo:after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(0deg, #07100d99, transparent 50%), linear-gradient(90deg, transparent 70%, #07100d30)
+    }
+
+    .photo-caption {
+      position: absolute;
+      z-index: 2;
+      left: 22px;
+      bottom: 20px;
+      color: #f1d998;
+      font: italic 15px var(--serif);
+      letter-spacing: .05em
+    }
+
+    .photo-stamp {
+      position: absolute;
+      z-index: 2;
+      top: 18px;
+      left: 18px;
+      border: 1px solid #e1c77a9c;
+      background: #07110cb8;
+      color: #f2dba3;
+      padding: 9px 12px;
+      font-size: 8px;
+      text-transform: uppercase;
+      letter-spacing: .18em
+    }
+
+    .story-copy .ornate-title {
+      font-size: clamp(36px, 4vw, 54px);
+      margin: 16px 0 20px
+    }
+
+    .story-copy p {
+      font-family: var(--sans);
+      font-size: 14px;
+      font-weight: 400;
+      color: #d0ccbd;
+      line-height: 1.8;
+      letter-spacing: normal;
+      max-width: 490px
+    }
+
+    .checklist {
+      list-style: none;
+      margin: 24px 0 28px;
+      padding: 0;
+      display: grid;
+      gap: 12px
+    }
+
+    .checklist li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-family: var(--sans);
+      font-size: 14px;
+      font-weight: 400;
+      color: #e5dfce;
+      letter-spacing: normal;
+      line-height: 1.6
+    }
+
+    .checklist li:before {
+      content: "✦";
+      display: inline-block;
+      flex: none;
+      color: #e4c66a;
+      font-size: 14px;
+      text-shadow: 0 0 8px #e4c66a88;
+      transform-origin: center;
+      animation: starTurn 5s linear infinite
+    }
+
+    .checklist li:nth-child(2):before {
+      animation-delay: -1.6s
+    }
+
+    .checklist li:nth-child(3):before {
+      animation-delay: -3.2s
+    }
+
+    @keyframes starTurn {
+      to {
+        transform: rotate(360deg)
+      }
+    }
+
+    /* benefits */
+    .benefits {
+      padding: 88px 0 94px;
+      position: relative
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 38px
+    }
+
+    .section-heading .ornate-title {
+      font-size: clamp(34px, 4.1vw, 51px);
+      margin: 15px 0
+    }
+
+    .section-heading p {
+      color: #aaa99d;
+      font: 15px/1.7 var(--serif);
+      margin: 0 auto;
+      max-width: 570px
+    }
+
+    .benefit-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px
+    }
+
+    .benefit {
+      background: linear-gradient(145deg, #111e17, #0a110e);
+      border: 1px solid #b79c5c43;
+      padding: 22px 20px 24px;
+      min-height: 185px;
+      position: relative;
+      transition: .25s
+    }
+
+    .benefit:hover {
+      transform: translateY(-5px);
+      border-color: #d8bd7d9c;
+      box-shadow: 0 16px 35px #0008
+    }
+
+    .benefit-icon {
+      font-size: 23px;
+      color: #d0b36c;
+      margin-bottom: 18px
+    }
+
+    .benefit h3 {
+      font: 500 16px var(--serif);
+      color: #e8d8ab;
+      margin: 0 0 10px;
+      letter-spacing: .05em;
+      text-transform: uppercase
+    }
+
+    .benefit p {
+      font-size: 11px;
+      color: #a9aa9d;
+      line-height: 1.65;
+      margin: 0
+    }
+
+    /* program */
+    .program {
+      padding: 78px 0 92px;
+      background: linear-gradient(180deg, #0b1711, #08100d 80%);
+      border-top: 1px solid #b2935c36;
+      border-bottom: 0
+    }
+
+    .program-top {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 28px;
+      margin-bottom: 28px
+    }
+
+    .program-top .section-heading {
+      text-align: left;
+      margin: 0
+    }
+
+    .program-top .section-heading .ornate-title {
+      font-size: clamp(37px, 4.2vw, 55px)
+    }
+
+    .program-note {
+      max-width: 330px;
+      color: #c7c3b4;
+      font-size: 14px;
+      line-height: 1.7;
+      margin-bottom: 6px
+    }
+
+    .filter-row {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      margin: 0 auto 24px
+    }
+
+    .filter-btn {
+      background: #0b1510;
+      border: 1px solid #c5a96c55;
+      color: #c2bdad;
+      padding: 10px 16px;
+      text-transform: uppercase;
+      letter-spacing: .13em;
+      font-size: 9px;
+      cursor: pointer;
+      transition: .2s
+    }
+
+    .filter-btn.active,
+    .filter-btn:hover {
+      background: #254332;
+      color: #f0d99d;
+      border-color: #d6bd7c
+    }
+
+    .event-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 17px
+    }
+
+    .event-card {
+      background: #0e1913;
+      border: 1px solid #c2a7654a;
+      position: relative;
+      transition: .25s;
+      overflow: hidden
+    }
+
+    .event-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 45px #0009;
+      border-color: #d8bd7d
+    }
+
+    .event-card.hidden {
+      display: none
+    }
+
+    .event-image {
+      height: 216px;
+      position: relative;
+      overflow: hidden
+    }
+
+    .event-image img {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      filter: saturate(.82);
+      transition: transform .6s
+    }
+
+    .event-card:hover .event-image img {
+      transform: scale(1.045)
+    }
+
+    .event-image:after {
+      content: "";
+      position: absolute;
+      inset: 0 0 0;
+      background: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%)
+    }
+
+    .event-tag {
+      position: absolute;
+      left: 13px;
+      top: 13px;
+      z-index: 2;
+      padding: 7px 10px;
+      background: #09120edb;
+      border: 1px solid #d4b97072;
+      color: #ebd59d;
+      font-size: 8px;
+      letter-spacing: .15em;
+      text-transform: uppercase
+    }
+
+    .event-body {
+      padding: 0 19px 18px;
+      position: relative;
+      margin-top: -9px;
+      z-index: 2;
+      display: flex;
+      flex-direction: column;
+      flex: 1
+    }
+
+    .event-body h3 {
+      font: 500 19px var(--serif);
+      letter-spacing: .03em;
+      text-transform: uppercase;
+      color: #ead8ab;
+      margin: 0 0 9px
+    }
+
+    .event-body p {
+      color: #a8aa9d;
+      font-size: 11px;
+      line-height: 1.65;
+      min-height: 36px;
+      margin: 0 0 15px
+    }
+
+    .event-bottom {
+      border-top: 1px solid #dbca8b25;
+      padding-top: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      color: #c5ae79;
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: .1em
+    }
+
+    .add-btn {
+      border: 0;
+      background: none;
+      color: #e6d198;
+      cursor: pointer;
+      font-size: 9px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: .09em;
+      padding: 7px 0
+    }
+
+    .add-btn:hover {
+      color: white
+    }
+
+    .add-btn.selected {
+      color: #85c59b
+    }
+
+    .plan-strip {
+      margin-top: 24px;
+      border: 1px solid #d4b97061;
+      background: linear-gradient(90deg, #12241a, #0b1510);
+      padding: 18px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 18px
+    }
+
+    .plan-strip p {
+      margin: 0;
+      color: #c7c2b1;
+      font-size: 11px
+    }
+
+    .plan-strip strong {
+      color: #e6d098;
+      font-family: var(--serif);
+      font-size: 16px;
+      font-weight: 500
+    }
+
+    .plan-count {
+      color: #e7ce8e;
+      font: italic 16px var(--serif)
+    }
+
+    /* special family section */
+    .family {
+      padding: 94px 0;
+      background-image: linear-gradient(90deg, #07100dee, #07100de3), var(--fair);
+      background-position: center;
+      background-size: cover;
+      background-attachment: fixed
+    }
+
+    .family-box {
+      max-width: 890px;
+      margin: auto;
+      border: 1px solid #c2a66560;
+      background: #08120fe8;
+      box-shadow: 0 24px 75px #0009;
+      padding: 43px 50px;
+      display: grid;
+      grid-template-columns: 1fr .85fr;
+      gap: 50px;
+      align-items: center
+    }
+
+    .family-box h2 {
+      font-size: clamp(34px, 4vw, 50px);
+      margin: 14px 0 16px
+    }
+
+    .family-box p {
+      font-family: var(--sans);
+      font-size: 14px;
+      font-weight: 400;
+      color: #d0ccbd;
+      line-height: 1.8;
+      letter-spacing: normal
+    }
+
+    .family-list {
+      display: grid;
+      gap: 13px
+    }
+
+    .family-item {
+      display: flex;
+      gap: 13px;
+      align-items: flex-start;
+      border-bottom: 1px solid #d0b96b2e;
+      padding-bottom: 12px
+    }
+
+    .family-item:last-of-type {
+      border: 0;
+      padding: 0
+    }
+
+    .family-item b {
+      color: #ffe39a;
+      font-size: 17px;
+      font-weight: 900;
+      line-height: 1;
+      text-shadow: 0 0 8px #f0cf70c9, 0 0 18px #e8bd4c8c;
+      animation: numberGlow 2.2s ease-in-out infinite alternate;
+      transition: transform .25s, color .25s, text-shadow .25s
+    }
+
+    .family-item:hover b {
+      transform: scale(1.18);
+      color: #fff4c7;
+      text-shadow: 0 0 12px #ffe38b, 0 0 28px #f2c653
+    }
+
+    @keyframes numberGlow {
+      from {
+        text-shadow: 0 0 5px #f0cf7080, 0 0 12px #e8bd4c55
+      }
+
+      to {
+        text-shadow: 0 0 11px #ffe39a, 0 0 25px #e8bd4caa
+      }
+    }
+
+    .family-item span {
+      color: #e0ddcf;
+      font-size: 14px;
+      line-height: 1.7
+    }
+
+    /* footer */
+    .footer {
+      position: relative;
+      padding: 70px 0 32px;
+      text-align: center;
+      background: radial-gradient(ellipse at 50% 100%, #12301e9c, transparent 55%)
+    }
+
+    .footer .ornate-title {
+      font-size: clamp(37px, 5vw, 60px);
+      margin: 13px auto
+    }
+
+    .footer p {
+      font: 15px var(--serif);
+      color: #b7ae96
+    }
+
+    .footer-brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #d7c184;
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: .18em;
+      margin-top: 29px
+    }
+
+    .footer-brand:before,
+    .footer-brand:after {
+      content: "✦";
+      color: #876d3b
+    }
+
+    .fineprint {
+      margin-top: 28px;
+      color: #77796c;
+      font-size: 8px;
+      letter-spacing: .04em;
+      line-height: 1.7
+    }
+
+    .snow-layer {
+      position: fixed;
+      inset: 0;
+      z-index: 30;
+      overflow: hidden;
+      pointer-events: none
+    }
+
+    .flake {
+      position: absolute;
+      top: -14px;
+      left: var(--x);
+      width: var(--size);
+      height: var(--size);
+      border-radius: 50%;
+      background: #fff8dc;
+      opacity: var(--op);
+      box-shadow: 0 0 7px #fff9;
+      animation: fall var(--duration) linear var(--delay) infinite
+    }
+
+    @keyframes fall {
+      to {
+        transform: translate3d(var(--drift), 110vh, 0) rotate(360deg)
+      }
+    }
+
+    .to-top {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      z-index: 35;
+      border: 1px solid #d3b97385;
+      background: #08120ddd;
+      color: #e5cd8e;
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      cursor: pointer;
+      opacity: 0;
+      pointer-events: none;
+      transition: .25s
+    }
+
+    .to-top.show {
+      opacity: 1;
+      pointer-events: auto
+    }
+
+    .to-top:hover {
+      background: #25402d
+    }
+
+    @media(max-width:900px) {
+      .shell {
+        width: min(100% - 42px, 720px)
+      }
+
+      .nav {
+        gap: 15px
+      }
+
+      .brand {
+        min-width: 0
+      }
+
+      .hero {
+        min-height: 720px;
+        background-position: 38% center;
+        background-image: linear-gradient(90deg, rgba(3, 8, 7, .2), rgba(3, 8, 7, .65) 50%, rgba(3, 8, 7, .91)), linear-gradient(0deg, #06100c 0%, transparent 26%, #050b0988 100%), var(--hero)
+      }
+
+      .hero-copy {
+        width: 60%
+      }
+
+      .story-grid {
+        gap: 35px
+      }
+
+      .benefit-grid {
+        grid-template-columns: repeat(2, 1fr)
+      }
+
+      .family-box {
+        gap: 25px;
+        padding: 35px
+      }
+
+      .event-image {
+        height: 180px
+      }
+    }
+
+    @media(max-width:640px) {
+      .shell {
+        width: calc(100% - 34px)
+      }
+
+      .site-head {
+        height: 72px
+      }
+
+      .brand-copy {
+        font-size: 11px
+      }
+
+      .brand-copy small {
+        font-size: 7px
+      }
+
+      .nav {
+        display: none
+      }
+
+      .head-action {
+        font-size: 0;
+        padding: 8px
+      }
+
+      .head-action .sym {
+        font-size: 15px
+      }
+
+      .hero {
+        min-height: 760px;
+        align-items: flex-end;
+        background-position: 32% center;
+        background-image: linear-gradient(0deg, #06100c 0%, rgba(4, 9, 8, .86) 32%, rgba(3, 8, 7, .18) 80%, #050b0999 100%), var(--hero)
+      }
+
+      .hero-content {
+        width: calc(100% - 34px);
+        margin: 72px auto 0;
+        justify-content: flex-start
+      }
+
+      .hero-copy {
+        width: 100%;
+        max-width: 460px;
+        padding: 20px 0 75px
+      }
+
+      .hero h1 {
+        font-size: clamp(46px, 14vw, 68px)
+      }
+
+      .hero-description {
+        font-size: 13px
+      }
+
+      .hero-scroll {
+        bottom: 12px
+      }
+
+      .hero-buttons {
+        gap: 8px
+      }
+
+      .btn {
+        padding: 14px 16px;
+        font-size: 9px
+      }
+
+      .hero-meta {
+        font-size: 8px;
+        gap: 11px
+      }
+
+      .intro {
+        padding: 65px 0 38px
+      }
+
+      .intro-cards {
+        grid-template-columns: 1fr;
+        margin-top: 28px
+      }
+
+      .intro-card {
+        min-height: 0
+      }
+
+      .story {
+        padding: 58px 0;
+        background-attachment: scroll
+      }
+
+      .story-grid {
+        grid-template-columns: 1fr;
+        gap: 28px
+      }
+
+      .story-photo {
+        min-height: 300px
+      }
+
+      .story-copy .ornate-title {
+        font-size: 39px
+      }
+
+      .benefits {
+        padding: 65px 0
+      }
+
+      .benefit-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px
+      }
+
+      .benefit {
+        padding: 17px 14px;
+        min-height: 173px
+      }
+
+      .benefit h3 {
+        font-size: 13px
+      }
+
+      .benefit p {
+        font-size: 10px
+      }
+
+      .program {
+        padding: 62px 0
+      }
+
+      .program-top {
+        display: block
+      }
+
+      .program-top .section-heading {
+        text-align: center
+      }
+
+      .program-note {
+        text-align: center;
+        margin: 14px auto 0
+      }
+
+      .filter-row {
+        flex-wrap: wrap
+      }
+
+      .filter-btn {
+        padding: 9px 11px;
+        font-size: 8px
+      }
+
+      .event-grid {
+        grid-template-columns: 1fr
+      }
+
+      .event-image {
+        height: 225px
+      }
+
+      .event-body p {
+        min-height: 0
+      }
+
+      .plan-strip {
+        align-items: flex-start;
+        flex-direction: column
+      }
+
+      .family {
+        padding: 60px 0;
+        background-attachment: scroll
+      }
+
+      .family-box {
+        grid-template-columns: 1fr;
+        padding: 26px 22px;
+        gap: 22px
+      }
+
+      .family-box h2 {
+        font-size: 38px
+      }
+
+      .footer {
+        padding-top: 55px
+      }
+
+      .garland .bulb {
+        width: 5px;
+        height: 7px
+      }
+
+      .to-top {
+        right: 12px;
+        bottom: 12px;
+        width: 38px;
+        height: 38px
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      *,
+      *:before,
+      *:after {
+        scroll-behavior: auto !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition: none !important
+      }
+    }
+
+    /* Event catalog: category and age filters */
+    .catalog-tools {
+      margin: 24px 0 16px;
+      padding: 15px;
+      border: 1px solid #c2a66540;
+      background: linear-gradient(110deg, #102019, #0a120e);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px 14px
+    }
+
+    .type-filters,
+    .age-filters {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      flex-wrap: wrap
+    }
+
+    .type-filter,
+    .age-filter {
+      background: transparent;
+      border: 1px solid #c5a96c44;
+      color: #c2bdad;
+      padding: 10px 15px;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-size: 9px;
+      cursor: pointer;
+      transition: .2s
+    }
+
+    .type-filter span {
+      color: #b9a167;
+      margin-left: 5px
+    }
+
+    .type-filter.active,
+    .type-filter:hover,
+    .age-filter.active,
+    .age-filter:hover {
+      background: #254332;
+      color: #f1dfa9;
+      border-color: #d6bd7c
+    }
+
+    .secondary-tools {
+      display: contents !important
+    }
+
+    /* One tools row: categories left, reset beside them, search pinned right. */
+    .catalog-tools {
+      gap: 10px !important;
+      padding: 15px 18px !important;
+      align-items: center !important
+    }
+
+    .catalog-tools .secondary-tools {
+      align-items: center !important
+    }
+
+    @media(min-width:1240px) {
+      .catalog-tools {
+        margin-left: 0 !important;
+        margin-right: 0 !important
+      }
+    }
+
+    @media(min-width:1330px) {
+      .catalog-tools {
+        margin-left: 0 !important;
+        margin-right: 0 !important
+      }
+    }
+
+    .catalog-tools .type-filters,
+    .catalog-tools .age-filters {
+      flex-wrap: nowrap !important;
+      gap: 4px !important
+    }
+
+    .catalog-tools .type-filter,
+    .catalog-tools .age-filter {
+      padding: 8px 11px !important;
+      font-size: 11px !important;
+      letter-spacing: .07em !important;
+      white-space: nowrap
+    }
+
+    .catalog-tools .search-box {
+      margin-left: auto !important;
+      flex: 0 1 185px !important;
+      min-width: 150px !important;
+      width: auto !important;
+      height: 38px !important
+    }
+
+    @media(min-width:1240px) {
+      .catalog-tools .search-box {
+        flex-basis: 200px !important
+      }
+    }
+
+    @media(max-width:640px) {
+      .catalog-tools .type-filters,
+      .catalog-tools .age-filters {
+        flex-wrap: wrap !important
+      }
+
+      .catalog-tools .search-box {
+        margin-left: 0 !important;
+        flex: 1 1 100% !important;
+        width: 100% !important;
+        height: 44px !important
+      }
+    }
+
+    .age-filter {
+      padding: 8px 12px;
+      font-size: 8px
+    }
+
+    .search-box {
+      height: 35px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 0 10px;
+      border: 1px solid #c5a96c44;
+      background: #07110d;
+      color: #d9c88f;
+      min-width: 220px
+    }
+
+    .search-box span {
+      font-size: 17px
+    }
+
+    .search-box input {
+      width: 100%;
+      border: 0;
+      outline: 0;
+      background: transparent;
+      color: #f1e8d6;
+      font-size: 10px
+    }
+
+    .search-box input::placeholder {
+      color: #817e70
+    }
+
+    .results-line {
+      margin: 0 0 13px;
+      color: #a9a99b;
+      font-size: 10px;
+      letter-spacing: .06em
+    }
+
+    .event-card {
+      display: flex;
+      flex-direction: column;
+      min-height: 100%;
+    }
+
+    .event-image {
+      height: 145px;
+      background-position: center;
+      background-size: cover;
+      position: relative
+    }
+
+    .event-image.art-theatre {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), var(--theatre)
+    }
+
+    .event-image.art-museum {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), var(--workshop)
+    }
+
+    .event-image.art-library {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), var(--fair)
+    }
+
+    .event-image:after {
+      background: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%)
+    }
+
+    .event-title-row {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px
+    }
+
+    .event-body h3 {
+      font-size: 20px;
+      font-weight: 700;
+      line-height: 1.22;
+      margin: 0 0 10px
+    }
+
+    .age-pill {
+      flex: none;
+      border: 1px solid #cfb46c65;
+      color: #dfca91;
+      padding: 4px 6px;
+      font-size: 8px;
+      letter-spacing: .06em
+    }
+
+    .event-body .event-desc {
+      font-size: 15px;
+      line-height: 1.6;
+      min-height: 0;
+      margin: 0 0 14px;
+      color: #d0ccbd
+    }
+
+    .event-info {
+      display: grid;
+      gap: 8px;
+      border-top: 1px solid #dbca8b25;
+      padding: 11px 0 0;
+      margin-top: 2px
+    }
+
+    .event-info-row {
+      display: grid;
+      grid-template-columns: 50px 1fr;
+      gap: 7px;
+      align-items: start
+    }
+
+    .event-info-row b {
+      font-size: 11px;
+      font-weight: 900;
+      color: #c4a968;
+      letter-spacing: .12em;
+      text-transform: uppercase
+    }
+
+    .event-info-row span {
+      font-size: 14px;
+      line-height: 1.5;
+      color: #f0ecdf
+    }
+
+    .event-info-row .event-dates {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 9px;
+      align-items: center
+    }
+
+    .event-dates .date-badge,
+    .event-times .time-badge {
+      display: inline-block;
+      padding: 2px 0 3px;
+      border-bottom: 1px solid #c9a957;
+      color: #f0d895;
+      font: 700 12px/1.25 var(--sans);
+      white-space: nowrap;
+      text-shadow: 0 0 10px #d3af5555
+    }
+
+    .event-info-row .event-times,
+    .event-info-row .event-place {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 9px;
+      align-items: center
+    }
+
+    .event-place .place-badge {
+      display: inline-block;
+      padding: 2px 0 3px;
+      border-bottom: 1px solid #c9a957;
+      color: #f0d895;
+      font: 700 12px/1.25 var(--sans);
+      text-shadow: 0 0 10px #d3af5555
+    }
+
+    .event-times .time-note {
+      font: 400 12px/1.45 var(--sans);
+      color: #d3c7a7
+    }
+
+    .event-note {
+      margin: 11px 0 0;
+      padding: 9px 10px;
+      border-left: 2px solid #cba951;
+      background: #c6a74c12;
+      color: #dfcc9d;
+      font-size: 11px;
+      line-height: 1.5
+    }
+
+    .event-note.alert {
+      border-left: 0;
+      background: transparent;
+      color: #c9c1ab;
+      padding: 6px 0 0
+    }
+
+    .event-footer {
+      margin-top: auto;
+      padding: 12px 0 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px
+    }
+
+    .event-price {
+      color: #e3ce96;
+      font: italic 13px Georgia, serif
+    }
+
+    .event-link {
+      font-size: 8px;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: #e0cb8d
+    }
+
+    .event-link:hover {
+      color: #fff
+    }
+
+    .event-empty {
+      grid-column: 1/-1;
+      padding: 36px;
+      text-align: center;
+      color: #c7b986;
+      border: 1px solid #c2a66540;
+      background: #102019
+    }
+
+    .catalog-note {
+      margin: 17px 0 0;
+      color: #9a9a8d;
+      font-size: 9px;
+      line-height: 1.6
+    }
+
+    .catalog-note span {
+      color: #d4ba79;
+      margin-right: 7px
+    }
+
+    @media(max-width:640px) {
+      .catalog-tools {
+        padding: 11px
+      }
+
+      .secondary-tools {
+        align-items: stretch;
+        flex-direction: column
+      }
+
+      .search-box {
+        width: 100%
+      }
+
+      .type-filter {
+        padding: 9px 11px;
+        font-size: 8px
+      }
+
+      .age-filters {
+        gap: 5px
+      }
+
+      .age-filter {
+        padding: 7px 9px
+      }
+
+      .event-image {
+        height: 165px
+      }
+
+      .event-body h3 {
+        font-size: 19px;
+        font-weight: 700
+      }
+
+      .event-info-row {
+        grid-template-columns: 53px 1fr
+      }
+    }
+
+
+    /* One conversion goal: buy a ticket */
+    .buy-card {
+      border: 1px solid #dfc77e;
+      background: linear-gradient(135deg, #9b2527, #6e1016);
+      color: #fff1d8;
+      padding: 10px 12px;
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: .2s
+    }
+
+    .buy-card:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 6px 18px #9c27274d
+    }
+
+    .buy-card span {
+      color: #f1d68e;
+      margin-left: 4px
+    }
+
+    .ticket-section {
+      padding: 86px 0;
+      background-image: linear-gradient(90deg, #07100def, #07100de6), var(--hero);
+      background-size: cover;
+      background-position: center 62%;
+      border-top: 1px solid #c1a46135;
+      border-bottom: 1px solid #c1a46135
+    }
+
+    .ticket-shell {
+      display: grid;
+      grid-template-columns: .7fr 1.3fr;
+      gap: 70px;
+      align-items: center;
+      max-width: 980px
+    }
+
+    .ticket-intro .ornate-title {
+      font-size: clamp(42px, 5vw, 65px);
+      margin: 18px 0
+    }
+
+    .ticket-intro p {
+      font: 14px/1.8 var(--serif);
+      color: #c6c0ad;
+      max-width: 300px
+    }
+
+    .ticket-ornament {
+      color: #ba9b5e;
+      letter-spacing: .7em;
+      margin-top: 26px
+    }
+
+    .ticket-ornament span {
+      color: #efda9b
+    }
+
+    .ticket-form {
+      border: 1px solid #d2b76d70;
+      background: linear-gradient(145deg, #102019f5, #07100df7);
+      padding: 28px 30px;
+      box-shadow: 0 25px 70px #0009
+    }
+
+    .form-kicker {
+      font: 500 17px var(--serif);
+      color: #e5d29d;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      margin-bottom: 18px
+    }
+
+    .field {
+      display: grid;
+      gap: 7px;
+      color: #d6c38c;
+      font-size: 9px;
+      text-transform: uppercase;
+      letter-spacing: .12em
+    }
+
+    .field-wide {
+      margin-bottom: 12px
+    }
+
+    .field input,
+    .field select {
+      width: 100%;
+      min-height: 43px;
+      border: 1px solid #c2a66550;
+      background: #07120e;
+      color: #f1e8d6;
+      padding: 11px 12px;
+      font: 12px var(--sans);
+      outline: none;
+      border-radius: 0
+    }
+
+    .field input:focus,
+    .field select:focus {
+      border-color: #d8bd7d;
+      box-shadow: 0 0 0 2px #d8bd7d1d
+    }
+
+    .field select option {
+      background: #0b1711;
+      color: #f1e8d6
+    }
+
+    .field input::placeholder {
+      color: #858677
+    }
+
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-bottom: 12px
+    }
+
+    .selected-event-note {
+      border-left: 2px solid #b79a5c;
+      background: #d2b66b10;
+      padding: 10px 12px;
+      color: #b9b5a6;
+      font-size: 10px;
+      line-height: 1.55;
+      margin-bottom: 14px
+    }
+
+    .consent {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      color: #aead9f;
+      font-size: 9px;
+      line-height: 1.5;
+      margin: 15px 0
+    }
+
+    .consent input {
+      accent-color: #a72b2d;
+      margin: 1px 0 0
+    }
+
+    .submit-ticket {
+      width: 100%;
+      margin-top: 2px
+    }
+
+    .form-disclaimer {
+      margin: 14px 0 0;
+      color: #b4b2a5;
+      font-size: 14px;
+      line-height: 1.6
+    }
+
+    .form-success {
+      display: none;
+      margin: 14px 0 0;
+      padding: 11px;
+      border: 1px solid #8bb38a66;
+      background: #18301d;
+      color: #d4e5c8;
+      font-size: 10px;
+      line-height: 1.6
+    }
+
+    .form-success.visible {
+      display: block
+    }
+
+    @media(max-width:760px) {
+      .ticket-shell {
+        grid-template-columns: 1fr;
+        gap: 25px
+      }
+
+      .ticket-intro {
+        text-align: center
+      }
+
+      .ticket-intro p {
+        margin-left: auto;
+        margin-right: auto
+      }
+
+      .ticket-ornament {
+        margin-top: 10px
+      }
+
+      .ticket-form {
+        padding: 24px 20px
+      }
+    }
+
+    @media(max-width:480px) {
+      .form-row {
+        grid-template-columns: 1fr
+      }
+
+      .ticket-section {
+        padding: 60px 0
+      }
+
+      .event-footer {
+        align-items: flex-start
+      }
+
+      .event-price {
+        padding-top: 8px
+      }
+    }
+
+
+    /* Header year gently glows and pulses automatically. */
+    .brand-year {
+      display: inline-block;
+      color: #ffe39a;
+      text-shadow: 0 0 8px #ffe39acc, 0 0 18px #e8bd4cbb, 0 0 30px #e8bd4c66
+    }
+
+
+    .event-image.queen-snow {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-9675b2c046b67e.jpg") !important;
+      background-position: center 72%;
+    }
+
+    .event-image.twelve-months {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-b6ef7de62e5043.jpg") !important;
+      background-position: center 74%;
+    }
+
+    .event-image.aunt-winter {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-3288bfaff9dfb9.jpg") !important;
+      background-position: center 68%;
+    }
+
+    .event-image.snowmen-adventure {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-9c402162f282e7.jpg") !important;
+      background-position: center 73%;
+    }
+
+    .event-image.white-tale {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-13d553c9441311.jpg") !important;
+      background-position: center 68%;
+    }
+
+    .event-image.konok-gorbunok {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-7e37eabb94b791.jpg") !important;
+      background-position: center 68%;
+    }
+
+    .event-image.baba-yaga {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-77b6c50f8f5048.jpg") !important;
+      background-position: center 68%;
+    }
+
+    .event-image.morozko {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-17f180ecea8eac.jpg") !important;
+      background-position: center 68%;
+    }
+
+    .event-image.lost-time {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-e3185aee73cde4.jpg") !important;
+      background-position: center 68%;
+    }
+
+    .event-image.flying-ship {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-0b1ca72d9483f6.jpg") !important;
+      background-position: center 68%;
+    }
+
+    .event-image.crooked-mirrors {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-0c72752daafd70.jpg") !important;
+      background-position: center 68%;
+    }
+
+    .event-image.gift-sunshine {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-0b8aa699741c68.jpg") !important;
+      background-position: center 68%;
+    }
+
+    .event-image.sneznost {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-4962a0617b7817.jpg") !important;
+      background-position: center 68%;
+    }
+
+    .event-image.beauty-winter {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-4f8ce77d283ca6.jpg") !important;
+      background-position: center 70%;
+    }
+
+    .event-image.podelniki {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-1d86de145b9e9e.jpg") !important;
+      background-position: center 60%;
+    }
+
+    .event-image.magic-ball {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-95ffc820ed2961.jpg") !important;
+      background-position: center 60%;
+    }
+
+    .event-image.snegurochka-visit {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-c7b0b58d417e46.jpg") !important;
+      background-position: center 70%;
+    }
+
+    .event-image.christmas-stars {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-063489ea202ad3.jpg") !important;
+      background-position: center 60%;
+    }
+
+    .event-image.mandarins {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-6e26d7a3ed3fed.jpg") !important;
+      background-position: center 60%;
+    }
+
+    .event-image.museum-club {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-3137914e0be143.jpg") !important;
+      background-position: center 70%;
+    }
+
+    .event-image.svyatki {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-458d922bf5b41d.jpg") !important;
+      background-position: center 70%;
+    }
+
+    .event-image.three-horses {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-90705551ae8281.jpg") !important;
+      background-position: center 70%;
+    }
+
+    .event-image.santa-post {
+      background-image: linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%), url("assets/embedded/inline-bcba36b135520c.jpg") !important;
+      background-position: center 70%;
+    }
+
+    .event-grid .event-image {
+      background-size: cover !important;
+      background-position: center center !important;
+    }
+
+    /* Readability and alignment refinements for the event catalog */
+    .program-top {
+      justify-content: center;
+      text-align: center
+    }
+
+    .program-top .section-heading {
+      text-align: center;
+      margin: 0 auto
+    }
+
+    .program-top .tiny-label {
+      justify-content: center
+    }
+
+    .type-filter {
+      font-size: 11px;
+      font-weight: 900
+    }
+
+    .age-filter {
+      font-size: 10px;
+      font-weight: 900
+    }
+
+    .search-box input {
+      font-size: 12px
+    }
+
+    .results-line {
+      font-size: 12px;
+      font-weight: 600
+    }
+
+    .age-pill {
+      font-size: 10px;
+      font-weight: 900;
+      padding: 5px 8px
+    }
+
+    .event-price {
+      font: bold italic 17px Georgia, serif
+    }
+
+    .event-info-row {
+      grid-template-columns: 78px minmax(0, 1fr);
+      gap: 10px
+    }
+
+    @media(max-width:640px) {
+      .event-info-row {
+        grid-template-columns: 70px minmax(0, 1fr)
+      }
+    }
+
+
+    /* A soft forest-clearing backdrop makes the benefits feel like the poster's continuation. */
+    .benefits {
+      padding: 96px 0 100px;
+      position: relative;
+      background-color: #08100d;
+      background-image: linear-gradient(180deg, #08100d 0%, rgba(8, 16, 13, .72) 11%, rgba(8, 16, 13, .30) 34%, rgba(8, 16, 13, .60) 74%, #08100d 100%), linear-gradient(90deg, rgba(5, 13, 9, .56), rgba(5, 13, 9, .08) 50%, rgba(5, 13, 9, .56)), url("assets/embedded/inline-820ae978aae4fe.jpg");
+      background-position: center top, center top, center 27%;
+      background-size: 100% 100%, 100% 100%, cover;
+      background-repeat: no-repeat
+    }
+
+
+
+
+
+    .benefits .section-heading .tiny-label {
+      justify-content: center;
+      text-align: center
+    }
+
+    .benefits .section-heading .tiny-label:before,
+    .benefits .section-heading .tiny-label:after {
+      display: block
+    }
+
+
+    .benefits-inner {
+      width: min(1180px, calc(100% - 72px));
+      margin: 0 auto;
+      position: relative;
+      z-index: 1
+    }
+
+    @media(max-width:900px) {
+      .benefits-inner {
+        width: min(100% - 42px, 720px)
+      }
+    }
+
+    @media(max-width:640px) {
+      .benefits-inner {
+        width: calc(100% - 34px)
+      }
+    }
+
+
+    /* Continue the snowy clearing behind the ticket form, without a divider seam. */
+    .ticket-section {
+      border-top: 0;
+      background-color: #08100d;
+      background-image: linear-gradient(180deg, rgba(8, 16, 13, .55) 0%, rgba(8, 16, 13, .74) 36%, rgba(8, 16, 13, .92) 100%), linear-gradient(90deg, rgba(5, 13, 9, .58), rgba(5, 13, 9, .18) 50%, rgba(5, 13, 9, .58)), url("assets/embedded/inline-820ae978aae4fe.jpg");
+      background-position: center top, center top, center 60%;
+      background-size: 100% 100%, 100% 100%, cover;
+      background-repeat: no-repeat
+    }
+
+
+    /* Match both adjoining sections to the exact same fixed background to eliminate the seam. */
+    .benefits,
+    .ticket-section {
+      background-color: #08100d;
+      background-image: linear-gradient(180deg, rgba(8, 16, 13, .67) 0%, rgba(8, 16, 13, .46) 38%, rgba(8, 16, 13, .76) 100%), linear-gradient(90deg, rgba(5, 13, 9, .48), rgba(5, 13, 9, .12) 50%, rgba(5, 13, 9, .48)), url("assets/embedded/inline-820ae978aae4fe.jpg");
+      background-position: center center, center center, center center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: fixed
+    }
+
+    .ticket-section {
+      border-top: 0
+    }
+
+    @media(max-width:640px) {
+
+      .benefits,
+      .ticket-section {
+        background-attachment: scroll;
+        background-position: center center, center center, center center
+      }
+    }
+
+
+    /* Fade the incoming clearing image into the evergreen poster background. */
+    .benefits {
+      background-image: linear-gradient(180deg, #08100d 0%, rgba(8, 16, 13, .88) 34%, rgba(8, 16, 13, 0) 100%), linear-gradient(180deg, rgba(8, 16, 13, .67) 0%, rgba(8, 16, 13, .46) 38%, rgba(8, 16, 13, .76) 100%), linear-gradient(90deg, rgba(5, 13, 9, .48), rgba(5, 13, 9, .12) 50%, rgba(5, 13, 9, .48)), url("assets/embedded/inline-820ae978aae4fe.jpg");
+      background-size: 100% 280px, cover, cover, cover;
+      background-position: center top, center center, center center, center center;
+      background-repeat: no-repeat;
+      background-attachment: scroll
+    }
+
+
+    /* Ticket application returns to the site's solid evergreen background. */
+    .ticket-section {
+      background-color: #08140e;
+      background-image: radial-gradient(ellipse at 50% 0%, rgba(22, 55, 35, .55), transparent 58%), linear-gradient(180deg, #0a1911 0%, #07100d 100%);
+      background-size: cover;
+      background-position: center;
+      background-attachment: scroll;
+      border-top: 0
+    }
+
+
+    .ticket-section {
+      position: relative;
+      border-top: 0 !important
+    }
+
+    .ticket-section:before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent 0%, #b99a5b55 16%, #d9bd7c 50%, #b99a5b55 84%, transparent 100%);
+      box-shadow: 0 0 10px #d7b96b44;
+      pointer-events: none
+    }
+
+
+
+
+    /* One consistent fine divider, matching the subtle section edge in the reference. */
+    main>section:not(.hero),
+    .footer {
+      position: relative
+    }
+
+    main>section:not(.hero) {
+      border-top: 0 !important
+    }
+
+    main>section:not(.hero):before,
+    .footer:before {
+      content: "";
+      position: absolute;
+      z-index: 8;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      background: rgba(174, 148, 91, .58);
+      box-shadow: none;
+      pointer-events: none
+    }
+
+
+    main>section,
+    .footer {
+      border-top: 0 !important;
+      border-bottom: 0 !important
+    }
+
+    .hero {
+      border-bottom: 0 !important
+    }
+
+
+    /* Let the family section's winter photograph show through without the inset green panel. */
+    .family-box {
+      background: transparent !important;
+      border: 0 !important;
+      box-shadow: none !important
+    }
+
+
+
+
+
+    /* Keep long age labels inside each event card instead of clipping beyond the edge. */
+    .event-title-row {
+      flex-wrap: wrap;
+      min-width: 0
+    }
+
+    .event-title-row h3 {
+      flex: 1 1 140px;
+      min-width: 0;
+      overflow-wrap: anywhere
+    }
+
+    .event-title-row .age-pill {
+      flex: 0 1 auto;
+      max-width: 100%;
+      white-space: normal;
+      overflow-wrap: anywhere;
+      text-align: center;
+      line-height: 1.3
+    }
+
+    @media(max-width:640px) {
+      .event-title-row {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 6px
+      }
+
+      .event-title-row h3 {
+        width: 100%
+      }
+
+      .event-title-row .age-pill {
+        align-self: flex-start;
+        max-width: 100%;
+        text-align: left
+      }
+    }
+
+
+    /* Keep the family guidance and event catalog on matching evergreen backgrounds. */
+    .family {
+      background-color: #08140e !important;
+      background-image: radial-gradient(ellipse at 50% 35%, rgba(28, 65, 43, .55), transparent 65%), linear-gradient(135deg, #0d2116 0%, #07120d 100%) !important;
+      background-attachment: scroll !important
+    }
+
+    .program {
+      background-color: #08110d !important;
+      background-image: radial-gradient(ellipse at 50% 0%, rgba(20, 48, 31, .45), transparent 60%), linear-gradient(180deg, #0b1711 0%, #08100d 85%) !important;
+      background-position: center;
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-attachment: scroll
+    }
+
+
+    .show-more-wrap {
+      display: flex;
+      justify-content: center;
+      margin: 28px 0 0
+    }
+
+    .show-more-btn {
+      padding: 13px 28px;
+      border: 1px solid #c5a96c;
+      background: linear-gradient(135deg, #14281c, #0a1510);
+      color: #ecd89f;
+      font: 800 11px var(--sans);
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background .2s, transform .2s, box-shadow .2s
+    }
+
+    .show-more-btn:hover {
+      background: linear-gradient(135deg, #203b29, #102117);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px #0005
+    }
+
+    .show-more-btn[hidden] {
+      display: none
+    }
+
+
+    .footer-nav {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 28px;
+      margin-top: 28px
+    }
+
+    .footer-nav a {
+      color: #d7c184;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      transition: color .2s
+    }
+
+    .footer-nav a:hover {
+      color: #fff0bc
+    }
+
+    @media(max-width:480px) {
+      .footer-nav {
+        gap: 18px
+      }
+
+      .footer-nav a {
+        font-size: 9px
+      }
+    }
+
+
+    /* Replace all hard gold separators with soft evergreen gradient blends between sections. */
+    main>section:not(.hero):before,
+    .ticket-section:before,
+    .footer:before {
+      content: none !important;
+      display: none !important
+    }
+
+    .hero {
+      border-bottom: 0 !important
+    }
+
+    .family {
+      background-image: linear-gradient(180deg, #07120d 0%, rgba(7, 18, 13, .52) 14%, rgba(7, 18, 13, 0) 38%, rgba(7, 18, 13, 0) 78%, #0b1711 100%), radial-gradient(ellipse at 50% 35%, rgba(28, 65, 43, .55), transparent 65%), linear-gradient(135deg, #0d2116 0%, #07120d 100%) !important;
+      background-size: 100% 100%, cover, cover !important;
+      background-position: center !important;
+      background-repeat: no-repeat !important
+    }
+
+    .program {
+      background-image: linear-gradient(180deg, #0b1711 0%, rgba(11, 23, 17, .34) 15%, rgba(8, 16, 13, .12) 78%, #08100d 100%), radial-gradient(ellipse at 50% 0%, rgba(20, 48, 31, .45), transparent 60%), linear-gradient(180deg, #0b1711 0%, #08100d 85%) !important;
+      background-size: 100% 100%, cover, cover !important;
+      background-position: center !important;
+      background-repeat: no-repeat !important
+    }
+
+    .ticket-section {
+      border-top: 0 !important;
+      background-image: linear-gradient(180deg, #08100d 0%, rgba(8, 16, 13, .38) 20%, rgba(8, 16, 13, .10) 82%, #07100d 100%), radial-gradient(ellipse at 50% 0%, rgba(22, 55, 35, .55), transparent 58%), linear-gradient(180deg, #0a1911 0%, #07100d 100%) !important;
+      background-size: 100% 100%, cover, cover !important;
+      background-position: center !important;
+      background-repeat: no-repeat !important
+    }
+
+    .footer {
+      background-image: linear-gradient(180deg, #07100d 0%, rgba(7, 16, 13, .7) 22%, transparent 100%), radial-gradient(ellipse at 50% 100%, #12301e9c, transparent 55%) !important
+    }
+
+
+    /* Dark festive image behind the catalog title, fading smoothly into the solid green filter/card area. */
+    main>section#program {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      background-color: #08100d !important;
+      background-image: linear-gradient(180deg, #0b1711 0%, #08100d 100%) !important
+    }
+
+    main>section#program:before {
+      content: "" !important;
+      display: block !important;
+      position: absolute;
+      z-index: 0;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: var(--fade-h, 348px);
+      pointer-events: none;
+      background-image: linear-gradient(180deg, rgba(3, 8, 6, .72) 0%, rgba(3, 8, 6, .8) 30%, rgba(4, 9, 7, .88) 50%, rgba(5, 11, 8, .94) 68%, rgba(6, 13, 9, .98) 84%, #0b1711 100%), var(--fair);
+      background-size: 100% 100%, cover;
+      background-position: center, center 44%;
+      background-repeat: no-repeat
+    }
+
+    main>section#program>.shell {
+      position: relative;
+      z-index: 1
+    }
+
+    @media(max-width:640px) {
+      main>section#program:before {
+        height: var(--fade-h, 400px);
+        background-position: center, center 38%
+      }
+    }
+
+
+    /* One matching interactive gold divider at every major section boundary. */
+    @keyframes sectionRuleGlow {
+
+      0%,
+      100% {
+        opacity: .55
+      }
+
+      50% {
+        opacity: .9
+      }
+    }
+
+    main>section#parents:before {
+      content: "" !important;
+      display: block !important;
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      z-index: 9;
+      pointer-events: none;
+      background: linear-gradient(90deg, transparent 0%, rgba(185, 154, 91, .42) 15%, rgba(217, 189, 124, .86) 50%, rgba(185, 154, 91, .42) 85%, transparent 100%);
+      box-shadow: 0 0 7px rgba(215, 185, 107, .25);
+      opacity: .72;
+      transition: opacity .35s ease, filter .35s ease, box-shadow .35s ease;
+      animation: sectionRuleGlow 5s ease-in-out infinite
+    }
+
+    main>section#program:after,
+    main>section#ticketForm:before,
+    body footer.footer:before {
+      content: "" !important;
+      display: block !important;
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 1px;
+      z-index: 9;
+      pointer-events: none;
+      background: linear-gradient(90deg, transparent 0%, rgba(185, 154, 91, .42) 15%, rgba(217, 189, 124, .86) 50%, rgba(185, 154, 91, .42) 85%, transparent 100%);
+      box-shadow: 0 0 7px rgba(215, 185, 107, .25);
+      opacity: .72;
+      transition: opacity .35s ease, filter .35s ease, box-shadow .35s ease;
+      animation: sectionRuleGlow 5s ease-in-out infinite
+    }
+
+    main>section#parents:hover:before,
+    main>section#program:hover:after,
+    main>section#ticketForm:hover:before,
+    body footer.footer:hover:before {
+      opacity: 1;
+      filter: brightness(1.45);
+      box-shadow: 0 0 13px rgba(231, 202, 132, .62)
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+
+      main>section#parents:before,
+      main>section#program:after,
+      main>section#ticketForm:before,
+      body footer.footer:before {
+        animation: none
+      }
+    }
+
+
+    .event-tag {
+      font-weight: 900 !important;
+      color: #f4dda0;
+      text-shadow: 0 1px 3px #000;
+    }
+
+
+    /* Festive image behind the ticket introduction, dissolving into the form's green side. */
+    .ticket-section {
+      position: relative;
+      isolation: isolate;
+      background-color: #08100d !important;
+      background-image: linear-gradient(90deg, rgba(0, 0, 0, 0) 40%, rgba(0, 0, 0, .16) 72%, rgba(0, 0, 0, .3) 100%) !important
+    }
+
+    .ticket-section:after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      background-image: linear-gradient(90deg, rgba(4, 10, 7, .42) 0%, rgba(4, 10, 7, .50) 34%, rgba(4, 10, 7, .58) 62%, rgba(4, 10, 7, .66) 100%), linear-gradient(180deg, rgba(5, 12, 9, .40) 0%, rgba(5, 12, 9, .26) 45%, rgba(5, 12, 9, .55) 100%), var(--fair);
+      background-size: 100% 100%, 100% 100%, cover;
+      background-position: center, center, left center;
+      background-repeat: no-repeat
+    }
+
+    .ticket-section .ticket-shell {
+      position: relative;
+      z-index: 1
+    }
+
+    @media(max-width:760px) {
+      .ticket-section:after {
+        background-image: linear-gradient(180deg, rgba(4, 10, 7, .45) 0%, rgba(4, 10, 7, .55) 35%, rgba(4, 10, 7, .62) 65%, rgba(4, 10, 7, .68) 100%), linear-gradient(90deg, rgba(5, 12, 9, .40), rgba(5, 12, 9, .60)), var(--fair);
+        background-size: 100% 100%, 100% 100%, cover;
+        background-position: center, center, center top
+      }
+    }
+
+
+    .ticket-intro p {
+      font-family: var(--sans) !important;
+      font-size: 15px !important;
+      font-weight: 400;
+      line-height: 1.6 !important;
+      letter-spacing: normal
+    }
+
+
+    /* Ticket form type scaled to the event-card typography for readability. */
+    .form-kicker {
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: .11em
+    }
+
+    .field {
+      font-size: 11px;
+      font-weight: 800;
+      letter-spacing: .1em
+    }
+
+    .field input,
+    .field select {
+      font-size: 14px;
+      font-weight: 500;
+      min-height: 48px
+    }
+
+    .selected-event-note {
+      font-size: 13px;
+      font-weight: 500;
+      line-height: 1.6
+    }
+
+    .consent {
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.55
+    }
+
+    .consent input {
+      width: 16px;
+      height: 16px;
+      flex: none
+    }
+
+    .form-disclaimer {
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.6
+    }
+
+    .form-success {
+      font-size: 13px;
+      font-weight: 600
+    }
+
+
+    .field input[type="date"] {
+      accent-color: #e5d29d;
+      color-scheme: dark
+    }
+
+    .field input[type="date"]::-webkit-calendar-picker-indicator {
+      filter: invert(81%) sepia(24%) saturate(630%) hue-rotate(2deg) brightness(104%);
+      opacity: 1;
+      cursor: pointer
+    }
+
+
+    .footer-resources {
+      max-width: 900px;
+      margin: 34px auto 0;
+      padding-top: 24px;
+      border-top: 1px solid #c5a96c35
+    }
+
+    .footer-resources h3 {
+      margin: 0 0 16px;
+      color: #d9c486;
+      font: 700 11px var(--sans);
+      letter-spacing: .16em;
+      text-transform: uppercase
+    }
+
+    .theatre-links {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px
+    }
+
+    .theatre-links a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 8px 13px;
+      border: 1px solid #c5a96c45;
+      background: linear-gradient(135deg, #112219, #0a1510);
+      color: #ddd1ad;
+      font: 600 11px var(--sans);
+      text-decoration: none;
+      transition: color .2s, border-color .2s, background .2s, transform .2s
+    }
+
+    .theatre-links a:hover {
+      color: #fff0bc;
+      border-color: #d9bd7c;
+      background: linear-gradient(135deg, #203a29, #122117);
+      transform: translateY(-2px)
+    }
+
+    .privacy-link {
+      display: inline-block;
+      margin-top: 20px;
+      color: #b9ad88;
+      font: 500 10px var(--sans);
+      text-decoration: underline;
+      text-decoration-color: #b9ad8877;
+      text-underline-offset: 4px
+    }
+
+    .privacy-link:hover {
+      color: #f0d895
+    }
+
+    .footer p.footer-disclaimer {
+      max-width: 760px;
+      margin: 12px auto 0;
+      color: #b4b2a5;
+      font: 500 12px/1.6 var(--sans);
+      text-align: center
+    }
+
+    .privacy-dialog {
+      position: fixed;
+      max-width: min(560px, calc(100% - 32px));
+      padding: 34px 30px 28px;
+      border: 1px solid #c5a96c;
+      background: linear-gradient(145deg, #12241a, #08110d);
+      color: #e7e0ce;
+      box-shadow: 0 24px 80px #000b
+    }
+
+    .privacy-dialog::backdrop {
+      background: #030806cc;
+      backdrop-filter: blur(4px)
+    }
+
+    .privacy-dialog h2 {
+      margin: 0 32px 16px 0;
+      color: #e5cf93;
+      font: 700 20px var(--serif)
+    }
+
+    .privacy-dialog p {
+      margin: 0;
+      color: #d1cebf;
+      font: 14px/1.7 var(--sans)
+    }
+
+    .privacy-close {
+      position: absolute;
+      top: 10px;
+      right: 12px;
+      width: 34px;
+      height: 34px;
+      border: 1px solid #c5a96c66;
+      background: #08110d;
+      color: #eddbab;
+      font-size: 23px;
+      cursor: pointer
+    }
+
+    @media(max-width:640px) {
+      .footer-resources {
+        margin-top: 27px
+      }
+
+      .theatre-links {
+        gap: 8px
+      }
+
+      .theatre-links a {
+        font-size: 10px;
+        padding: 8px 10px
+      }
+    }
+
+
+    .footer-resources .resource-group+.resource-group {
+      margin-top: 24px
+    }
+
+
+    /* Clickable logos sourced from each institution's public site. */
+    .theatre-links {
+      display: none !important
+    }
+
+    .org-logo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(138px, 1fr));
+      gap: 12px;
+      max-width: 1000px;
+      margin: 0 auto
+    }
+
+    .org-logo-card {
+      min-height: 108px;
+      padding: 11px 12px 9px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1px solid #c5a96c70;
+      background: linear-gradient(145deg, #f3f0e6, #ded8c5);
+      text-decoration: none;
+      box-shadow: 0 8px 22px #0003;
+      transition: transform .24s ease, border-color .24s ease, box-shadow .24s ease, background .24s ease
+    }
+
+    .org-logo-card img {
+      display: block;
+      width: 100%;
+      height: 56px;
+      max-width: 132px;
+      object-fit: contain
+    }
+
+    .org-logo-card span {
+      color: #26352b;
+      font: 700 9px/1.25 var(--sans);
+      letter-spacing: .035em;
+      text-align: center
+    }
+
+    .org-logo-card.logo-dark {
+      background: linear-gradient(145deg, #14271c, #0a1510)
+    }
+
+    .org-logo-card.logo-dark span {
+      color: #ead7a1
+    }
+
+    .org-logo-card.logo-dark img {
+      max-width: 142px
+    }
+
+    .org-logo-card.logo-square img {
+      width: 52px;
+      height: 52px;
+      border-radius: 5px
+    }
+
+    .org-logo-card:hover {
+      transform: translateY(-4px);
+      border-color: #e5cc82;
+      box-shadow: 0 13px 30px #0006
+    }
+
+    .org-logo-card:focus-visible {
+      outline: 2px solid #e5cc82;
+      outline-offset: 3px
+    }
+
+    .footer-resources .resource-group+.resource-group {
+      margin-top: 30px
+    }
+
+    @media(max-width:640px) {
+      .org-logo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 9px
+      }
+
+      .org-logo-card {
+        min-height: 100px;
+        padding: 9px
+      }
+
+      .org-logo-card img {
+        height: 50px
+      }
+
+      .org-logo-card span {
+        font-size: 8px
+      }
+    }
+
+
+    /* Uniform evergreen logo tiles, matching the Musical Theatre tile; convert dark monochrome marks to ivory for legibility. */
+    .org-logo-card,
+    .org-logo-card.logo-dark {
+      background: linear-gradient(145deg, #14271c, #0a1510) !important;
+      border-color: #c5a96c70
+    }
+
+    .org-logo-card span,
+    .org-logo-card.logo-dark span {
+      color: #ead7a1 !important
+    }
+
+    .org-logo-card[href^="https://arlekin-omsk.ru"] img,
+    .org-logo-card[href^="https://galerka-omsk.ru"] img,
+    .org-logo-card[href^="https://5ththeatreomsk.ru"] img,
+    .org-logo-card[href^="https://vrubel.ru"] img {
+      filter: brightness(0) invert(1) drop-shadow(0 1px 3px #0005)
+    }
+
+
+    /* Compact, centered logo rows: six theaters and two museums on one row at desktop widths. */
+    .footer-resources {
+      max-width: 1140px;
+      margin-left: auto;
+      margin-right: auto
+    }
+
+    .org-logo-grid {
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      max-width: 1120px;
+      gap: 10px;
+      margin-left: auto;
+      margin-right: auto
+    }
+
+    .resource-group:nth-child(2) .org-logo-grid {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      max-width: 440px
+    }
+
+    .org-logo-card {
+      min-height: 94px;
+      padding: 8px 9px 7px
+    }
+
+    .org-logo-card img {
+      max-width: 116px;
+      height: 46px
+    }
+
+    .org-logo-card.logo-dark img {
+      max-width: 124px
+    }
+
+    .org-logo-card.logo-square img {
+      width: 44px;
+      height: 44px
+    }
+
+    .org-logo-card span,
+    .org-logo-card.logo-dark span {
+      font-size: 8px
+    }
+
+    @media(max-width:1000px) {
+      .org-logo-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr))
+      }
+
+      .resource-group:nth-child(2) .org-logo-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        max-width: 100%
+      }
+    }
+
+    @media(max-width:640px) {
+
+      .org-logo-grid,
+      .resource-group:nth-child(2) .org-logo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        max-width: 100%
+      }
+
+      .org-logo-card {
+        min-height: 88px
+      }
+    }
+
+
+    /* Equal compact square tiles, centered as a logo strip. */
+    .org-logo-grid {
+      grid-template-columns: repeat(6, 98px);
+      justify-content: center;
+      max-width: 100%;
+      gap: 12px
+    }
+
+    .resource-group:nth-child(2) .org-logo-grid {
+      grid-template-columns: repeat(2, 98px);
+      justify-content: center;
+      max-width: 100%
+    }
+
+    .org-logo-card {
+      width: 98px;
+      height: 98px;
+      min-height: 0;
+      aspect-ratio: 1;
+      padding: 7px 6px;
+      gap: 5px;
+      box-sizing: border-box
+    }
+
+    .org-logo-card img,
+    .org-logo-card.logo-dark img {
+      width: auto;
+      max-width: 80px;
+      height: 48px
+    }
+
+    .org-logo-card.logo-square img {
+      width: 40px;
+      height: 40px
+    }
+
+    .org-logo-card span,
+    .org-logo-card.logo-dark span {
+      font-size: 7px;
+      line-height: 1.15;
+      max-width: 100%
+    }
+
+    @media(max-width:1000px) {
+
+      .org-logo-grid,
+      .resource-group:nth-child(2) .org-logo-grid {
+        grid-template-columns: repeat(auto-fit, 98px);
+        justify-content: center
+      }
+    }
+
+    @media(max-width:640px) {
+
+      .org-logo-grid,
+      .resource-group:nth-child(2) .org-logo-grid {
+        grid-template-columns: repeat(auto-fit, 88px);
+        gap: 9px
+      }
+
+      .org-logo-card {
+        width: 88px;
+        height: 88px
+      }
+
+      .org-logo-card img,
+      .org-logo-card.logo-dark img {
+        max-width: 70px;
+        height: 41px
+      }
+
+      .org-logo-card.logo-square img {
+        width: 36px;
+        height: 36px
+      }
+    }
+
+
+
+
+    /* Footer logo rows sit directly beneath the navigation without an internal divider or category headings. */
+    .footer-resources {
+      border-top: 0 !important;
+      padding-top: 0 !important
+    }
+
+
+    /* Hanging red holiday ornaments at both sides of the family section. */
+    .family {
+      position: relative;
+      isolation: isolate
+    }
+
+    .family-ornaments {
+      position: absolute;
+      inset: 0;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden
+    }
+
+    .family-ornament {
+      position: absolute;
+      top: 0;
+      width: clamp(105px, 12vw, 175px);
+      height: auto;
+      object-fit: contain;
+      transform-origin: 50% 2%;
+      filter: drop-shadow(0 10px 24px #0007);
+      animation: baubleSway 5.4s ease-in-out infinite alternate
+    }
+
+    .family-ornament-left {
+      left: clamp(18px, 4.5vw, 72px)
+    }
+
+    .family-ornament-right {
+      right: clamp(18px, 4.5vw, 72px);
+      transform: scaleX(-1);
+      animation-name: baubleSwayReverse;
+      animation-delay: -2.7s
+    }
+
+    @keyframes baubleSway {
+      from {
+        rotate: -2.4deg
+      }
+
+      to {
+        rotate: 2.4deg
+      }
+    }
+
+    @keyframes baubleSwayReverse {
+      from {
+        rotate: 2.4deg
+      }
+
+      to {
+        rotate: -2.4deg
+      }
+    }
+
+    .family .family-box {
+      position: relative;
+      z-index: 1
+    }
+
+    @media(max-width:900px) {
+      .family-ornament {
+        width: clamp(78px, 12vw, 118px)
+      }
+
+      .family-ornament-left {
+        left: 8px
+      }
+
+      .family-ornament-right {
+        right: 8px
+      }
+    }
+
+    @media(max-width:640px) {
+      .family-ornaments {
+        display: none
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      .family-ornament {
+        animation: none
+      }
+    }
+
+
+    /* Keep the ornate reference bauble unmirrored; both hanging cords remain visibly gold. */
+    .family-ornament-right {
+      transform: none !important
+    }
+
+
+    /* Visible, continuous gold suspension threads. Each thread and bauble sway together. */
+    .family-ornament-wrap {
+      position: absolute;
+      top: 0;
+      width: clamp(105px, 12vw, 175px);
+      height: clamp(195px, 25vw, 270px);
+      transform-origin: 50% 0;
+      animation: baubleSway 5.4s ease-in-out infinite alternate;
+      z-index: 0
+    }
+
+    .family-ornament-wrap-left {
+      left: clamp(18px, 4.5vw, 72px)
+    }
+
+    .family-ornament-wrap-right {
+      right: clamp(18px, 4.5vw, 72px);
+      animation-name: baubleSwayReverse;
+      animation-delay: -2.7s
+    }
+
+    .family-gold-thread {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 5px;
+      height: 68px;
+      border-radius: 4px;
+      background: repeating-linear-gradient(135deg, #5d3a0d 0 1px, #ffe49a 1px 2px, #b58128 2px 3px, #fff1bd 3px 4px);
+      box-shadow: 0 0 5px rgba(255, 213, 111, .65), inset 0 0 1px #fff6d7;
+      z-index: 1
+    }
+
+    .family-ornament-wrap .family-ornament {
+      top: 58px;
+      left: 0 !important;
+      right: auto !important;
+      width: 100%;
+      height: auto;
+      animation: none;
+      transform: none !important;
+      z-index: 2;
+      filter: drop-shadow(0 10px 24px #0007)
+    }
+
+    @media(max-width:900px) {
+      .family-ornament-wrap {
+        width: clamp(78px, 12vw, 118px);
+        height: clamp(155px, 22vw, 210px)
+      }
+
+      .family-ornament-wrap-left {
+        left: 8px
+      }
+
+      .family-ornament-wrap-right {
+        right: 8px
+      }
+
+      .family-gold-thread {
+        height: 58px;
+        width: 4px
+      }
+
+      .family-ornament-wrap .family-ornament {
+        top: 50px
+      }
+    }
+
+    @media(max-width:640px) {
+      .family-ornaments {
+        display: none
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      .family-ornament-wrap {
+        animation: none
+      }
+    }
+
+
+    /* Lower the left bauble by lengthening only its gold cord. */
+    .family-ornament-wrap-left .family-gold-thread {
+      height: 116px
+    }
+
+    .family-ornament-wrap-left .family-ornament {
+      top: 106px
+    }
+
+    @media(max-width:900px) {
+      .family-ornament-wrap-left .family-gold-thread {
+        height: 88px
+      }
+
+      .family-ornament-wrap-left .family-ornament {
+        top: 80px
+      }
+    }
+
+
+    /* Final responsive system: wide desktop → laptop/tablet → mobile → compact phones. */
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 18px
+    }
+
+    body {
+      min-width: 280px;
+      width: 100%;
+      overflow-x: hidden
+    }
+
+    img,
+    svg,
+    video {
+      max-width: 100%
+    }
+
+    button,
+    input,
+    select,
+    textarea {
+      font: inherit;
+      max-width: 100%
+    }
+
+    .event-card,
+    .event-body,
+    .event-info,
+    .event-info-row,
+    .ticket-form,
+    .field {
+      min-width: 0
+    }
+
+    .event-info-row span,
+    .event-desc,
+    .selected-event-note {
+      overflow-wrap: anywhere
+    }
+
+    /* Keep the family ornaments only where they sit outside the text column. */
+    @media(max-width:1200px) {
+      .family-ornaments {
+        display: none !important
+      }
+    }
+
+    /* Compact desktop and landscape tablets. */
+    @media(max-width:1000px) {
+      .shell {
+        width: calc(100% - 48px);
+        max-width: 900px
+      }
+
+      .hero-content {
+        width: calc(100% - 48px)
+      }
+
+      .hero-copy {
+        width: min(58%, 560px)
+      }
+
+      .event-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 14px
+      }
+
+      .event-image {
+        height: 190px
+      }
+
+      .catalog-tools {
+        padding: 14px
+      }
+
+      .ticket-shell {
+        width: calc(100% - 48px);
+        gap: 24px
+      }
+
+      .footer-resources {
+        width: calc(100% - 40px)
+      }
+
+      .org-logo-grid,
+      .resource-group:nth-child(2) .org-logo-grid {
+        grid-template-columns: repeat(auto-fit, minmax(76px, 98px));
+        justify-content: center
+      }
+
+      .family {
+        background-attachment: scroll
+      }
+    }
+
+    /* Tablet and large phones: compact navigation, single-column family section. */
+    @media(max-width:760px) {
+      .site-head {
+        height: auto;
+        min-height: 68px;
+        padding: 10px 0
+      }
+
+      .head-inner {
+        gap: 12px;
+        align-items: center
+      }
+
+      .brand {
+        min-width: 0;
+        flex: 0 1 auto
+      }
+
+      .brand-copy {
+        font-size: 11px;
+        line-height: 1.15
+      }
+
+      .brand-copy small {
+        font-size: 7px
+      }
+
+      .nav {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        justify-content: flex-end;
+        font-size: 9px;
+        letter-spacing: .07em;
+        flex-wrap: wrap
+      }
+
+      .nav a {
+        white-space: nowrap
+      }
+
+      .hero {
+        min-height: min(760px, 100svh);
+        min-height: max(640px, 92svh);
+        background-attachment: scroll
+      }
+
+      .hero-content {
+        margin-top: 80px
+      }
+
+      .hero-copy {
+        width: min(68%, 500px)
+      }
+
+      .hero h1 {
+        font-size: clamp(40px, 8vw, 58px);
+        line-height: 1.03
+      }
+
+      .hero-description {
+        font-size: 15px;
+        line-height: 1.65
+      }
+
+      .program,
+      .ticket-section {
+        padding-top: 54px;
+        padding-bottom: 58px
+      }
+
+      .program-top {
+        margin-bottom: 22px
+      }
+
+      .catalog-tools {
+        gap: 12px
+      }
+
+      .type-filters,
+      .age-filters {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 7px
+      }
+
+      .type-filter,
+      .age-filter {
+        min-height: 40px;
+        padding: 9px 12px
+      }
+
+      .secondary-tools {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 10px
+      }
+
+      .search-box {
+        width: 100%;
+        min-width: 0;
+        height: 44px
+      }
+
+      .event-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px
+      }
+
+      .event-image {
+        height: 170px
+      }
+
+      .event-body {
+        padding: 15px
+      }
+
+      .event-title-row {
+        gap: 8px;
+        align-items: flex-start
+      }
+
+      .event-title-row h3 {
+        font-size: 17px;
+        line-height: 1.2
+      }
+
+      .age-pill {
+        flex: 0 0 auto
+      }
+
+      .event-info-row {
+        grid-template-columns: 62px minmax(0, 1fr);
+        gap: 8px
+      }
+
+      .family {
+        padding: 52px 0
+      }
+
+      .family-box {
+        width: 100%;
+        grid-template-columns: 1fr;
+        gap: 20px;
+        padding: 24px 20px
+      }
+
+      .family-box h2 {
+        font-size: clamp(32px, 6vw, 40px)
+      }
+
+      .ticket-shell {
+        grid-template-columns: 1fr;
+        gap: 20px
+      }
+
+      .ticket-intro {
+        text-align: center
+      }
+
+      .ticket-intro p {
+        margin-left: auto;
+        margin-right: auto
+      }
+
+      .ticket-ornament {
+        display: none
+      }
+
+      .ticket-form {
+        padding: 22px
+      }
+
+      .form-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px
+      }
+
+      .footer {
+        padding: 48px 0 24px
+      }
+
+      .footer-nav {
+        gap: 14px
+      }
+
+      .footer-nav a {
+        font-size: 10px
+      }
+
+      .footer-resources {
+        width: 100%;
+        margin-top: 22px
+      }
+
+      .to-top {
+        right: 12px;
+        bottom: 12px
+      }
+
+      .snow-layer .flake:nth-child(n+30) {
+        display: none
+      }
+    }
+
+    /* Phones: readable stacked cards and fields; decorative motion reduced. */
+    @media(max-width:540px) {
+
+      .shell,
+      .hero-content {
+        width: calc(100% - 32px)
+      }
+
+      .site-head {
+        padding: 8px 0
+      }
+
+      .head-inner {
+        gap: 8px
+      }
+
+      .brand-copy {
+        font-size: 10px
+      }
+
+      .brand-copy small {
+        font-size: 6.5px
+      }
+
+      .nav {
+        gap: 9px;
+        font-size: 8px;
+        letter-spacing: .04em
+      }
+
+      .hero {
+        min-height: 690px;
+        min-height: max(620px, 94svh);
+        align-items: flex-end;
+        background-position: 38% center
+      }
+
+      .hero-content {
+        margin-top: 104px
+      }
+
+      .hero-copy {
+        width: 100%;
+        max-width: none;
+        padding: 20px 0 68px
+      }
+
+      .hero h1 {
+        font-size: clamp(38px, 11vw, 54px);
+        margin-bottom: 14px
+      }
+
+      .hero-description {
+        font-size: 14px;
+        line-height: 1.6;
+        max-width: 38em
+      }
+
+      .hero-meta,
+      .hero-scroll {
+        display: none
+      }
+
+      .hero-buttons {
+        gap: 10px
+      }
+
+      .hero-buttons .btn {
+        min-height: 44px;
+        padding: 12px 15px;
+        font-size: 10px
+      }
+
+      .section-heading .ornate-title,
+      .program-top .section-heading .ornate-title {
+        font-size: clamp(34px, 9vw, 46px)
+      }
+
+      .program,
+      .ticket-section {
+        padding: 44px 0
+      }
+
+      .program-top {
+        margin-bottom: 18px
+      }
+
+      .catalog-tools {
+        padding: 10px;
+        margin-top: 18px
+      }
+
+      .type-filters,
+      .age-filters {
+        gap: 6px
+      }
+
+      .type-filter,
+      .age-filter {
+        flex: 1 1 auto;
+        min-height: 42px;
+        padding: 9px 8px;
+        font-size: 10px
+      }
+
+      .event-grid {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 14px
+      }
+
+      .event-image {
+        height: clamp(170px, 54vw, 245px)
+      }
+
+      .event-body {
+        padding: 16px
+      }
+
+      .event-title-row h3 {
+        font-size: 18px
+      }
+
+      .event-desc,
+      .event-info-row span {
+        font-size: 13px;
+        line-height: 1.55
+      }
+
+      .event-info-row {
+        grid-template-columns: 66px minmax(0, 1fr)
+      }
+
+      .event-footer {
+        gap: 12px;
+        flex-wrap: wrap
+      }
+
+      .event-footer .btn {
+        min-height: 44px
+      }
+
+      .family {
+        padding: 42px 0
+      }
+
+      .family-box {
+        padding: 10px 2px;
+        gap: 18px
+      }
+
+      .family-box h2 {
+        font-size: clamp(30px, 8vw, 38px);
+        line-height: 1.07
+      }
+
+      .family-box p,
+      .family-item span {
+        font-size: 14px;
+        line-height: 1.65
+      }
+
+      .ticket-shell {
+        width: calc(100% - 32px)
+      }
+
+      .ticket-intro .ornate-title {
+        font-size: clamp(37px, 10vw, 50px)
+      }
+
+      .ticket-form {
+        padding: 18px 14px
+      }
+
+      .form-row {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 10px;
+        margin-bottom: 10px
+      }
+
+      .field input,
+      .field select {
+        width: 100%;
+        min-height: 44px
+      }
+
+      .consent {
+        align-items: flex-start;
+        gap: 10px;
+        line-height: 1.45
+      }
+
+      .consent input {
+        flex: 0 0 20px;
+        min-width: 20px;
+        min-height: 20px
+      }
+
+      .submit-ticket {
+        width: 100%;
+        min-height: 46px
+      }
+
+      .footer-nav {
+        gap: 12px 18px
+      }
+
+      .footer-resources {
+        margin-top: 18px
+      }
+
+      .org-logo-grid,
+      .resource-group:nth-child(2) .org-logo-grid {
+        grid-template-columns: repeat(auto-fit, minmax(76px, 88px));
+        gap: 8px
+      }
+
+      .org-logo-card {
+        width: 88px;
+        height: 88px
+      }
+
+      .snow-layer .flake:nth-child(n+16) {
+        display: none
+      }
+
+      .garland .bulb:nth-child(even) {
+        display: none
+      }
+    }
+
+    /* Narrow phones, including 320px layouts. */
+    @media(max-width:380px) {
+
+      .shell,
+      .hero-content {
+        width: calc(100% - 24px)
+      }
+
+      .site-head {
+        padding-top: 7px
+      }
+
+      .head-inner {
+        flex-wrap: wrap;
+        justify-content: center;
+        row-gap: 5px
+      }
+
+      .brand {
+        flex: 1 0 100%;
+        justify-content: center;
+        text-align: center
+      }
+
+      .nav {
+        width: 100%;
+        justify-content: center;
+        gap: 18px;
+        font-size: 8px
+      }
+
+      .hero-content {
+        margin-top: 112px
+      }
+
+      .hero h1 {
+        font-size: clamp(35px, 10.5vw, 42px)
+      }
+
+      .hero-description {
+        font-size: 13px
+      }
+
+      .hero-buttons {
+        flex-direction: column;
+        align-items: stretch
+      }
+
+      .hero-buttons .btn {
+        width: 100%;
+        justify-content: center
+      }
+
+      .program-top .section-heading .ornate-title {
+        font-size: 34px
+      }
+
+      .catalog-tools {
+        padding: 8px
+      }
+
+      .type-filter,
+      .age-filter {
+        font-size: 9px;
+        padding-left: 6px;
+        padding-right: 6px
+      }
+
+      .ticket-shell {
+        width: calc(100% - 24px)
+      }
+
+      .ticket-form {
+        padding: 16px 12px
+      }
+
+      .footer-nav {
+        gap: 10px 14px
+      }
+
+      .to-top {
+        width: 36px;
+        height: 36px;
+        right: 8px;
+        bottom: 8px
+      }
+    }
+
+    /* Tiny screens / reduced motion: prioritize text and controls over decoration. */
+    @media(max-width:320px) {
+      .hero {
+        min-height: 640px;
+        min-height: max(600px, 94svh)
+      }
+
+      .brand-copy {
+        font-size: 9px
+      }
+
+      .nav {
+        gap: 12px;
+        font-size: 7px
+      }
+
+      .age-filter,
+      .type-filter {
+        font-size: 8px
+      }
+
+      .event-body {
+        padding: 13px
+      }
+
+      .event-title-row h3 {
+        font-size: 16px
+      }
+
+      .ticket-intro p,
+      .field,
+      .consent {
+        font-size: 13px
+      }
+    }
+
+    @media(prefers-reduced-motion:reduce) {
+      html {
+        scroll-behavior: auto
+      }
+
+      *,
+      *::before,
+      *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important
+      }
+    }
+
+
+    /* Center the family advice content and align the ticket-section eyebrow. */
+    .family-box {
+      grid-template-columns: minmax(0, 1fr) !important;
+      max-width: 820px;
+      text-align: center;
+      justify-items: center;
+      gap: 24px
+    }
+
+    .family-box .tiny-label {
+      justify-content: center;
+      text-align: center
+    }
+
+    .family-box h2,
+    .family-box p {
+      text-align: center
+    }
+
+    .family-box p {
+      max-width: 680px;
+      margin-left: auto;
+      margin-right: auto
+    }
+
+    .family-list {
+      width: min(100%, 720px)
+    }
+
+    .family-item {
+      justify-content: center
+    }
+
+    .family-item span {
+      text-align: left
+    }
+
+    .ticket-intro .tiny-label {
+      justify-content: center;
+      text-align: center;
+      width: 100%
+    }
+
+    /* Keep the closing footer headline on one line at all supported widths. */
+    .footer .ornate-title {
+      white-space: nowrap;
+      font-size: clamp(14px, 4.2vw, 44px) !important;
+      letter-spacing: .025em;
+      line-height: 1.1;
+      max-width: 100%
+    }
+
+    @media(max-width:540px) {
+      .family-item {
+        justify-content: flex-start;
+        text-align: left
+      }
+
+      .family-box h2 {
+        margin-left: auto;
+        margin-right: auto
+      }
+    }
+
+
+    /* Center the family/advice block on compact screens. */
+    @media(max-width:800px) {
+      .family-box {
+        grid-template-columns: minmax(0, 1fr) !important;
+        text-align: center;
+        justify-items: center
+      }
+
+      .family-box .tiny-label {
+        justify-content: center
+      }
+
+      .family-box h2,
+      .family-box p {
+        text-align: center
+      }
+
+      .family-list {
+        width: 100%
+      }
+
+      .family-item {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        gap: 7px
+      }
+
+      .family-item span {
+        text-align: center
+      }
+    }
+
+    /* Event cards: natural content height, no stretched title/description gaps or edge-hugging CTAs. */
+    .event-grid {
+      align-items: start
+    }
+
+    .event-card {
+      height: auto;
+      min-height: 0;
+      align-self: start
+    }
+
+    .event-body {
+      display: block;
+      flex: 0 0 auto;
+      min-height: 0;
+      padding: 18px clamp(16px, 2.5vw, 24px) 20px
+    }
+
+    .event-title-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: start;
+      justify-content: initial;
+      gap: 8px
+    }
+
+    .event-title-row h3 {
+      width: auto;
+      min-width: 0;
+      margin: 0 0 8px;
+      line-height: 1.2
+    }
+
+    .event-title-row .age-pill {
+      align-self: start;
+      justify-self: end
+    }
+
+    .event-body .event-desc {
+      min-height: 0;
+      margin: 0 0 12px
+    }
+
+    .event-footer {
+      margin-top: 12px !important;
+      padding: 12px 0 0;
+      align-items: center;
+      gap: 12px
+    }
+
+    .event-footer .btn {
+      margin-left: auto;
+      flex: 0 1 auto;
+      max-width: 100%;
+      white-space: nowrap
+    }
+
+    @media(max-width:800px) {
+      .event-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+        justify-items: center;
+        gap: 16px
+      }
+
+      .event-card {
+        width: min(100%, 640px)
+      }
+
+      .event-image {
+        height: clamp(190px, 38vw, 250px)
+      }
+
+      .event-body {
+        padding: 18px clamp(18px, 4vw, 28px) 22px
+      }
+    }
+
+    /* At tablet widths, balance an odd final result by centering it rather than leaving it against an edge. */
+    @media(min-width:801px) and (max-width:1000px) {
+      .event-grid:has(> .event-card:last-child:nth-child(odd))>.event-card:last-child {
+        grid-column: 1/-1;
+        width: min(100%, 620px);
+        justify-self: center
+      }
+    }
+
+    @media(max-width:420px) {
+      .event-footer {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        align-items: stretch
+      }
+
+      .event-footer .btn {
+        width: 100%;
+        margin-left: 0;
+        justify-content: center
+      }
+
+      .event-price {
+        overflow-wrap: anywhere
+      }
+    }
+
+
+    /* Restore the desktop family block: left-aligned two-column layout above 800px. */
+    @media(min-width:801px) {
+      .family-box {
+        grid-template-columns: minmax(0, 1fr) minmax(0, .85fr) !important;
+        max-width: 890px;
+        text-align: left;
+        justify-items: stretch;
+        gap: 34px
+      }
+
+      .family-box .tiny-label {
+        justify-content: flex-start;
+        text-align: left
+      }
+
+      .family-box h2,
+      .family-box p {
+        text-align: left
+      }
+
+      .family-box p {
+        margin-left: 0;
+        margin-right: 0
+      }
+
+      .family-list {
+        width: 100%
+      }
+
+      .family-item {
+        flex-direction: row;
+        align-items: flex-start;
+        justify-content: flex-start;
+        text-align: left
+      }
+
+      .family-item span {
+        text-align: left
+      }
+    }
+
+    /* At 800px and below, collapse to one centered column. */
+    @media(max-width:800px) {
+      .family-box {
+        grid-template-columns: minmax(0, 1fr) !important;
+        text-align: center;
+        justify-items: center
+      }
+
+      .family-box .tiny-label {
+        justify-content: center;
+        text-align: center
+      }
+
+      .family-box h2,
+      .family-box p {
+        text-align: center
+      }
+
+      .family-box p {
+        margin-left: auto;
+        margin-right: auto
+      }
+
+      .family-item {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center
+      }
+
+      .family-item span {
+        text-align: center
+      }
+    }
+
+
+    /* Keep each advice number at the beginning of its text row on compact screens. */
+    @media(max-width:800px) {
+      .family-item {
+        flex-direction: row !important;
+        align-items: flex-start !important;
+        justify-content: center !important;
+        text-align: left !important;
+        gap: 12px
+      }
+
+      .family-item b {
+        flex: 0 0 34px;
+        text-align: left
+      }
+
+      .family-item span {
+        flex: 0 1 680px;
+        max-width: calc(100% - 46px);
+        text-align: left !important
+      }
+    }
+
+
+    /* Give every event card a consistent fixed height within each responsive layout. */
+    .event-grid {
+      align-items: stretch !important
+    }
+
+    .event-card {
+      height: 600px !important;
+      min-height: 600px !important;
+      align-self: stretch !important;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden
+    }
+
+    .event-card .event-image {
+      height: 205px !important;
+      min-height: 205px;
+      flex: 0 0 205px
+    }
+
+    .event-card .event-body {
+      height: auto;
+      min-height: 0;
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      padding: 18px 20px 20px;
+      overflow: hidden
+    }
+
+    .event-card .event-body>* {
+      flex-shrink: 0
+    }
+
+    .event-card .event-title-row {
+      flex: 0 0 auto
+    }
+
+    .event-card .event-info {
+      flex: 0 0 auto
+    }
+
+    .event-card .event-footer {
+      margin-top: auto !important;
+      flex: 0 0 auto
+    }
+
+    @media(min-width:801px) and (max-width:1000px) {
+      .event-card {
+        height: 640px !important;
+        min-height: 640px !important
+      }
+    }
+
+    @media(max-width:800px) {
+      .event-card {
+        height: 640px !important;
+        min-height: 640px !important
+      }
+
+      .event-card .event-image {
+        height: 205px !important;
+        min-height: 205px;
+        flex-basis: 205px
+      }
+    }
+
+    @media(max-width:540px) {
+      .event-card {
+        height: 660px !important;
+        min-height: 660px !important
+      }
+
+      .event-card .event-image {
+        height: 195px !important;
+        min-height: 195px;
+        flex-basis: 195px
+      }
+
+      .event-card .event-body {
+        padding: 17px 18px 19px
+      }
+    }
+
+    @media(max-width:380px) {
+      .event-card {
+        height: 720px !important;
+        min-height: 720px !important
+      }
+
+      .event-card .event-image {
+        height: 180px !important;
+        min-height: 180px;
+        flex-basis: 180px
+      }
+
+      .event-card .event-body {
+        padding: 15px 15px 17px
+      }
+    }
+
+
+    @media(min-width:801px) and (max-width:1100px) {
+      .event-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr))
+      }
+
+      .event-card {
+        height: 640px !important;
+        min-height: 640px !important
+      }
+    }
+
+    @media(min-width:801px) and (max-width:1100px) {
+      .event-grid:has(> .event-card:last-child:nth-child(odd))>.event-card:last-child {
+        grid-column: 1/-1;
+        width: min(100%, 620px);
+        justify-self: center
+      }
+    }
+
+
+    /* Remove oversized fixed card heights: cards share their grid-row height and fit their own content. */
+    .event-grid {
+      align-items: stretch !important;
+      grid-auto-rows: auto
+    }
+
+    .event-card {
+      height: auto !important;
+      min-height: 0 !important;
+      align-self: stretch !important;
+      overflow: hidden
+    }
+
+    .event-card .event-image {
+      height: 205px !important;
+      min-height: 205px;
+      flex: 0 0 205px
+    }
+
+    .event-card .event-body {
+      height: auto;
+      min-height: 0;
+      flex: 1 1 auto;
+      display: flex;
+      flex-direction: column;
+      padding: 18px 20px 20px;
+      overflow: visible
+    }
+
+    .event-card .event-body>* {
+      flex-shrink: 0
+    }
+
+    .event-card .event-footer {
+      margin-top: 14px !important;
+      flex: 0 0 auto
+    }
+
+    @media(max-width:800px) {
+      .event-card .event-image {
+        height: clamp(190px, 38vw, 250px) !important;
+        min-height: clamp(190px, 38vw, 250px);
+        flex-basis: clamp(190px, 38vw, 250px)
+      }
+    }
+
+    @media(max-width:540px) {
+      .event-card .event-body {
+        padding: 17px 18px 19px
+      }
+    }
+
+    @media(max-width:380px) {
+      .event-card .event-body {
+        padding: 15px 15px 17px
+      }
+    }
+
+
+    /* Keep all theatre logos on one compact row on small tablets and narrow desktop screens. */
+    @media(min-width:641px) and (max-width:1000px) {
+      .footer-resources .resource-group:first-child .org-logo-grid {
+        grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+        gap: 6px;
+        width: 100%;
+        max-width: 100%
+      }
+
+      .footer-resources .resource-group:nth-child(2) .org-logo-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+        gap: 7px;
+        width: 100%;
+        max-width: 440px
+      }
+
+      .footer-resources .org-logo-card {
+        width: 100% !important;
+        height: auto !important;
+        min-width: 0;
+        aspect-ratio: 1;
+        padding: 5px 3px;
+        gap: 3px
+      }
+
+      .footer-resources .org-logo-card img {
+        width: auto;
+        max-width: 84%;
+        height: 36px;
+        object-fit: contain
+      }
+
+      .footer-resources .org-logo-card span {
+        max-width: 100%;
+        font-size: 6px !important;
+        line-height: 1.1
+      }
+    }
+
+
+    /* Logo grids stay on one centered row at every viewport width. */
+    .footer-resources {
+      width: 100%;
+      max-width: 1140px;
+      margin-left: auto;
+      margin-right: auto;
+      padding: 0 clamp(10px, 3vw, 24px) !important;
+      box-sizing: border-box
+    }
+
+    .footer-resources .resource-group:first-child .org-logo-grid {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr)) !important;
+      gap: clamp(2px, 1vw, 10px);
+      width: min(100%, 840px);
+      max-width: 840px;
+      margin: 0 auto;
+      justify-content: center
+    }
+
+    .footer-resources .resource-group:nth-child(2) .org-logo-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+      gap: clamp(3px, 1.2vw, 12px);
+      width: min(100%, 480px);
+      max-width: 480px;
+      margin: 0 auto;
+      justify-content: center
+    }
+
+    .footer-resources .org-logo-card {
+      width: min(98px, 100%) !important;
+      height: auto !important;
+      min-width: 0;
+      aspect-ratio: 1;
+      justify-self: center;
+      box-sizing: border-box;
+      padding: clamp(2px, 1vw, 8px);
+      gap: 3px
+    }
+
+    .footer-resources .org-logo-card img {
+      width: auto;
+      max-width: 84%;
+      height: clamp(16px, 5vw, 48px);
+      object-fit: contain
+    }
+
+    .footer-resources .org-logo-card span {
+      max-width: 100%;
+      font-size: clamp(4px, .65vw, 7px) !important;
+      line-height: 1.05;
+      overflow-wrap: anywhere
+    }
+
+    @media(max-width:480px) {
+      .footer-resources {
+        padding-left: 12px !important;
+        padding-right: 12px !important
+      }
+
+      .footer-resources .resource-group+.resource-group {
+        margin-top: 18px
+      }
+
+      .footer-resources .org-logo-card img {
+        max-width: 118px !important;
+        height: 46px !important
+      }
+    }
+
+
+    /* Add safe side insets to the numbered family tips on narrow screens. */
+    @media(max-width:800px) {
+      .family-list {
+        width: min(100%, 720px) !important;
+        margin-inline: auto;
+        padding-inline: clamp(18px, 4vw, 32px);
+        box-sizing: border-box
+      }
+
+      .family-item {
+        gap: 14px
+      }
+    }
+
+    @media(max-width:380px) {
+      .family-list {
+        padding-inline: 16px
+      }
+    }
+
+
+    /* Subtle snowfall: lower overall opacity, soften the glow, and reduce particle count. */
+    .snow-layer {
+      opacity: .28
+    }
+
+    .snow-layer .flake {
+      box-shadow: 0 0 3px rgba(255, 248, 220, .28)
+    }
+
+    .snow-layer .flake:nth-child(n+37) {
+      display: none
+    }
+
+
+    /* Align purchase buttons at a shared baseline within each event-card row. */
+    .event-card .event-body {
+      display: flex;
+      flex-direction: column;
+      flex: 1 1 auto
+    }
+
+    .event-card .event-footer {
+      margin-top: auto !important;
+      align-items: center;
+      justify-content: space-between
+    }
+
+    .event-card .event-footer .btn {
+      align-self: center
+    }
+
+
+    /* Text-only show-more/show-less control with a softly glowing underline. */
+    .show-more-btn {
+      position: relative;
+      padding: 10px 4px 12px;
+      border: 0;
+      background: transparent !important;
+      color: #ecd89f;
+      font: 800 11px var(--sans);
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      cursor: pointer;
+      box-shadow: none !important;
+      transform: none !important;
+      transition: color .2s ease
+    }
+
+    .show-more-btn:after {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 4px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #d8bd7d 18%, #fff0b5 50%, #d8bd7d 82%, transparent);
+      box-shadow: 0 0 7px rgba(235, 205, 124, .55);
+      transition: height .2s ease, box-shadow .2s ease
+    }
+
+    .show-more-btn:hover {
+      background: transparent !important;
+      color: #fff0bc;
+      transform: none !important;
+      box-shadow: none !important
+    }
+
+    .show-more-btn:hover:after {
+      height: 2px;
+      box-shadow: 0 0 12px rgba(255, 224, 145, .9)
+    }
+
+    .show-more-btn:focus-visible {
+      outline: 2px solid #e7ca84;
+      outline-offset: 5px
+    }
+  
+    /* Keep card content rows aligned so metadata and the footer never jump between cards. */
+    .event-card {height:100%; min-height:0; align-self:stretch}
+    .event-card .event-body {display:flex; flex:1 1 auto; flex-direction:column; min-height:0}
+    .event-card .event-title-row {height:50px; min-height:50px; overflow:hidden}
+    .event-card .event-title-row h3 {font-size:18px; line-height:1.15; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2; overflow:hidden}
+    .event-card .event-desc {height:48px; min-height:48px; max-height:48px; overflow:hidden; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:2}
+    .event-card .event-info {margin-top:2px; gap:5px; border-top:0}
+    .event-card .event-info-row.date-info-row {height:52px; min-height:52px}
+    .event-card .event-info-row.time-info-row {height:52px; min-height:52px}
+    .event-card .event-info-row.place-info-row {height:27px; min-height:27px}
+    .event-card .event-info-row .event-dates {height:48px; min-height:48px; overflow:visible; align-content:flex-start; gap:4px 8px}
+    .event-card .event-info-row .event-times {height:48px; min-height:48px; overflow:visible; align-content:flex-start; gap:4px 8px}
+    .event-card .event-dates .date-badge,
+    .event-card .event-times .time-badge {border-bottom:1px solid #c9a957; padding-bottom:3px}
+    .event-card .event-footer {margin-top:auto !important; min-height:50px}
+    .reset-filters {color:#e3ce96; flex:0 0 auto; width:auto}
+    .reset-filters:hover, .reset-filters:focus-visible {border-color:#d9bd7c; color:#fff0bc; background:#203a29}
+    .site-head {position:fixed; top:0; left:0; right:0; z-index:44; background:linear-gradient(180deg, #07100df2, #07100dc9 75%, transparent); backdrop-filter:blur(7px); -webkit-backdrop-filter:blur(7px)}
+    @media(max-width:760px) {.reset-filters {justify-self:stretch; width:100%}}
+    .nav {font-family:var(--sans)!important; font-size:9px!important; font-weight:800!important; letter-spacing:.12em!important; color:#bca76d!important; text-transform:uppercase; flex-wrap:nowrap!important; white-space:nowrap; width:auto!important; justify-content:flex-end; gap:clamp(7px,2vw,18px)!important}
+    .nav a {color:#bca76d; opacity:1; white-space:nowrap}
+    .head-inner {flex-wrap:nowrap!important; justify-content:space-between; gap:8px!important}
+    .brand {flex:0 1 auto!important; width:auto!important; min-width:0!important; white-space:nowrap}
+    .brand-copy {white-space:nowrap}
+    @media(max-width:380px) {
+      .nav {font-size:7px!important; letter-spacing:.08em!important; gap:5px!important}
+      .brand-copy {font-size:11px}
+      .head-inner {gap:6px!important}
+    }
+
+    /* Footer navigation: same scale as the header menu. */
+    .footer-nav {
+      gap: clamp(16px, 2.6vw, 36px) !important;
+      margin-top: 28px
+    }
+
+    .footer-nav a {
+      font-size: 13px !important;
+      font-weight: 800 !important;
+      letter-spacing: .17em !important;
+      text-transform: uppercase
+    }
+
+    @media(max-width:760px) {
+      .footer-nav a {
+        font-size: 11px !important
+      }
+    }
+
+    /* Header: brand left, section links centered, ticket link right — all sized like the brand wordmark. */    .head-inner {
+      display: grid !important;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center
+    }
+
+    .head-inner .brand {
+      justify-self: start
+    }
+
+    .head-inner .nav {
+      justify-self: center;
+      justify-content: center !important;
+      gap: clamp(14px, 2.6vw, 36px) !important;
+      font-size: 13px !important;
+      font-weight: 800 !important;
+      letter-spacing: .17em !important
+    }
+
+    .head-inner .nav-buy {
+      justify-self: end;
+      font-family: var(--sans);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .17em;
+      text-transform: uppercase;
+      text-decoration: none;
+      white-space: nowrap;
+      color: #bca76d;
+      text-shadow: 0 0 6px #e8c982aa, 0 0 14px #e8c98266, 0 0 26px #e8c98244;
+      transition: color .2s, text-shadow .2s
+    }
+
+    .head-inner .nav-buy:hover,
+    .head-inner .nav-buy:focus-visible {
+      color: #ffe9a8;
+      text-shadow: 0 0 8px #e8c982, 0 0 18px #e8c982aa, 0 0 34px #e8c98277
+    }
+
+    @media(max-width:760px) {
+      .head-inner {
+        grid-template-columns: 1fr auto 1fr;
+        gap: 8px
+      }
+
+      .head-inner .nav {
+        font-size: 11px !important;
+        letter-spacing: .12em !important;
+        gap: 12px !important
+      }
+
+      .head-inner .nav-buy {
+        font-size: 11px;
+        letter-spacing: .12em
+      }
+    }
+
+    @media(max-width:560px) {
+      .head-inner {
+        grid-template-columns: auto 1fr;
+        grid-template-rows: auto auto;
+        row-gap: 4px
+      }
+
+      .head-inner .brand {
+        grid-column: 1;
+        grid-row: 1
+      }
+
+      .head-inner .nav-buy {
+        grid-column: 2;
+        grid-row: 1;
+        justify-self: end
+      }
+
+      .head-inner .nav {
+        grid-column: 1 / -1;
+        grid-row: 2;
+        justify-self: center;
+        font-size: 11px !important
+      }
+    }
+
+    .event-image.beauty-adult {background-image:linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%),url("assets/embedded/inline-7397fc8fbc6627.webp");background-position:center 55%;background-size:cover}
+
+    .event-image.konok-gorbunok {background-image:linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%),url("assets/embedded/inline-8ec700a970e833.jpg");background-position:center 55%;background-size:cover}
+    .event-image.baba-yaga {background-image:linear-gradient(0deg, #0e1913 0%, rgba(14, 25, 19, .84) 9%, rgba(14, 25, 19, .64) 20%, rgba(14, 25, 19, .47) 32%, rgba(14, 25, 19, .33) 44%, rgba(14, 25, 19, .21) 56%, rgba(14, 25, 19, .12) 68%, rgba(14, 25, 19, .06) 80%, rgba(14, 25, 19, .02) 91%, rgba(14, 25, 19, 0) 100%),url("assets/embedded/inline-7012aa538a80f5.jpg");background-position:center 55%;background-size:cover}
+
+
+    /* Compact fixed-size event cards: tighter metadata spacing and uniform card height. */
+    .event-grid {
+      gap: 12px !important;
+      align-items: stretch !important
+    }
+
+    .event-card {
+      height: 450px !important;
+      min-height: 450px !important;
+      max-height: 450px !important;
+      display: flex !important;
+      flex-direction: column !important;
+      overflow: hidden !important
+    }
+
+    .event-card .event-image {
+      height: 180px !important;
+      min-height: 180px !important;
+      flex: 0 0 180px !important
+    }
+
+    .event-card .event-body {
+      padding: 12px 16px 14px !important;
+      margin-top: -4px !important;
+      gap: 0 !important
+    }
+
+    .event-card .event-title-row {
+      height: 44px !important;
+      min-height: 44px !important;
+      margin-bottom: 2px !important
+    }
+
+    .event-card .event-title-row h3 {
+      margin: 0 !important;
+      font-size: 18px !important;
+      line-height: 1.15 !important
+    }
+
+    .event-card .event-desc {
+      height: 42px !important;
+      min-height: 42px !important;
+      max-height: 42px !important;
+      margin: 0 0 8px !important;
+      font-size: 14px !important;
+      line-height: 1.45 !important
+    }
+
+    .event-card .event-info {
+      margin-top: 0 !important;
+      padding-top: 7px !important;
+      gap: 3px !important
+    }
+
+    .event-card .event-info-row {
+      gap: 5px !important
+    }
+
+    .event-card .event-info-row.date-info-row,
+    .event-card .event-info-row.time-info-row,
+    .event-card .event-info-row.place-info-row {
+      height: auto !important;
+      min-height: 0 !important
+    }
+
+    .event-card .event-info-row .event-dates,
+    .event-card .event-info-row .event-times {
+      height: auto !important;
+      min-height: 0 !important;
+      gap: 3px 7px !important
+    }
+
+    .event-card .event-info-row span {
+      line-height: 1.35 !important
+    }
+
+    .event-card .event-dates .date-badge,
+    .event-card .event-times .time-badge,
+    .event-card .place-badge {
+      padding: 1px 0 2px !important
+    }
+
+    .event-card .event-footer {
+      min-height: 42px !important;
+      padding-top: 7px !important
+    }
+
+    @media(max-width:800px) and (min-width:481px) {
+      .event-card {
+        height: 415px !important;
+        min-height: 415px !important;
+        max-height: 415px !important
+      }
+
+      .event-card .event-image {
+        height: 175px !important;
+        min-height: 175px !important;
+        flex-basis: 175px !important
+      }
+
+      .event-card .event-body {
+        padding: 11px 15px 13px !important
+      }
+    }
+
+    @media(max-width:480px) and (min-width:421px) {
+      .event-card {
+        height: 455px !important;
+        min-height: 455px !important;
+        max-height: 455px !important
+      }
+
+      .event-card .event-image {
+        height: 175px !important;
+        min-height: 175px !important;
+        flex-basis: 175px !important
+      }
+    }
+
+    @media(max-width:420px) and (min-width:396px) {
+      .event-card {
+        height: 479px !important;
+        min-height: 479px !important;
+        max-height: 479px !important
+      }
+
+      .event-card .event-image {
+        height: 175px !important;
+        min-height: 175px !important;
+        flex-basis: 175px !important
+      }
+    }
+
+    @media(max-width:395px) and (min-width:381px) {
+      .event-card {
+        height: 504px !important;
+        min-height: 504px !important;
+        max-height: 504px !important
+      }
+
+      .event-card .event-image {
+        height: 175px !important;
+        min-height: 175px !important;
+        flex-basis: 175px !important
+      }
+    }
+
+    @media(max-width:380px) {
+      .event-card {
+        height: 492px !important;
+        min-height: 492px !important;
+        max-height: 492px !important
+      }
+
+      .event-card .event-image {
+        height: 165px !important;
+        min-height: 165px !important;
+        flex-basis: 165px !important
+      }
+    }
+
+
+    /* Plain footer logos: no tile wrapper, larger captions. */
+    .footer-resources .org-logo-card {
+      background: none !important;
+      border: 0 !important;
+      box-shadow: none !important;
+      border-radius: 0 !important;
+      min-height: 0 !important;
+      padding: 0 !important;
+      width: auto !important;
+      aspect-ratio: auto !important;
+      gap: 9px !important
+    }
+
+    .footer-resources .org-logo-card:hover {
+      transform: none !important;
+      border-color: transparent !important;
+      box-shadow: none !important
+    }
+
+    .footer-resources .org-logo-card:hover span {
+      color: #fff0bc !important
+    }
+
+    .footer-resources .org-logo-card img {
+      width: auto !important;
+      max-width: 132px !important;
+      height: 54px !important;
+      object-fit: contain !important
+    }
+
+    .footer-resources .org-logo-card span,
+    .footer-resources .org-logo-card.logo-dark span {
+      font-size: 12px !important;
+      line-height: 1.3 !important;
+      letter-spacing: .03em !important;
+      color: #ecd9a4 !important;
+      max-width: 175px !important
+    }
+
+    /* Keep the ticket section exactly as tall as the “Спокойно взрослым, волшебно детям” section. */
+    #ticketForm {
+      display: flex;
+      align-items: center
+    }
+
+    @media(max-width:640px) {
+      .footer-resources .org-logo-card img {
+        height: 46px !important;
+        max-width: 118px !important
+      }
+
+      .footer-resources .org-logo-card span,
+      .footer-resources .org-logo-card.logo-dark span {
+        font-size: 12px !important
+      }
+    }
+
+    /* Theatres and museums together: all footer logos in one continuous row. */
+    .footer-resources .org-logo-grid {
+      display: flex !important;
+      flex-wrap: nowrap;
+      justify-content: center;
+      align-items: flex-start;
+      gap: clamp(16px, 2.4vw, 36px) !important;
+      width: 100% !important;
+      max-width: 100% !important
+    }
+
+    .footer-resources .org-logo-card {
+      flex: 0 1 auto !important;
+      min-width: 0 !important
+    }
+
+    .footer-resources .org-logo-card img {
+      height: clamp(34px, 3.8vw, 50px) !important;
+      max-width: clamp(44px, 6.4vw, 104px) !important;
+      width: auto !important
+    }
+
+    .footer-resources .org-logo-card span,
+    .footer-resources .org-logo-card.logo-dark span {
+      font-size: clamp(9px, .85vw, 11px) !important;
+      line-height: 1.25 !important;
+      max-width: clamp(58px, 7.6vw, 122px) !important
+    }
+
+    @media(max-width:640px) {
+      .footer-resources .org-logo-grid {
+        justify-content: flex-start;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        padding-bottom: 6px
+      }
+
+      .footer-resources .org-logo-grid::-webkit-scrollbar {
+        display: none
+      }
+
+      .footer-resources .org-logo-card {
+        flex: 0 0 auto !important
+      }
+
+      .footer-resources .org-logo-card img {
+        height: 42px !important;
+        max-width: 92px !important
+      }
+
+      .footer-resources .org-logo-card span,
+      .footer-resources .org-logo-card.logo-dark span {
+        font-size: 10.5px !important;
+        max-width: 104px !important
+      }
+    }
+
+</style>
+</head>
+
+<body>
+  <div class="snow-layer" id="snowLayer" aria-hidden="true"></div>
+  <div class="garland" aria-hidden="true"><i class="bulb"
+      style="--x:3%;--color:#f5cf78;--speed:1.10s;--delay:0.00s"></i><i class="bulb"
+      style="--x:10%;--color:#ea6054;--speed:1.41s;--delay:0.22s"></i><i class="bulb"
+      style="--x:17%;--color:#84bd7d;--speed:1.72s;--delay:0.44s"></i><i class="bulb"
+      style="--x:24%;--color:#e6ded0;--speed:2.03s;--delay:0.66s"></i><i class="bulb"
+      style="--x:31%;--color:#f5cf78;--speed:1.10s;--delay:0.88s"></i><i class="bulb"
+      style="--x:38%;--color:#ea6054;--speed:1.41s;--delay:1.10s"></i><i class="bulb"
+      style="--x:45%;--color:#84bd7d;--speed:1.72s;--delay:0.00s"></i><i class="bulb"
+      style="--x:52%;--color:#e6ded0;--speed:2.03s;--delay:0.22s"></i><i class="bulb"
+      style="--x:59%;--color:#f5cf78;--speed:1.10s;--delay:0.44s"></i><i class="bulb"
+      style="--x:66%;--color:#ea6054;--speed:1.41s;--delay:0.66s"></i><i class="bulb"
+      style="--x:73%;--color:#84bd7d;--speed:1.72s;--delay:0.88s"></i><i class="bulb"
+      style="--x:80%;--color:#e6ded0;--speed:2.03s;--delay:1.10s"></i><i class="bulb"
+      style="--x:87%;--color:#f5cf78;--speed:1.10s;--delay:0.00s"></i><i class="bulb"
+      style="--x:94%;--color:#ea6054;--speed:1.41s;--delay:0.22s"></i></div>
+  <header class="site-head">
+    <div class="shell head-inner">
+      <a class="brand" href="#top"><span class="brand-copy">Омск · <span class="brand-year">2027</span></span></a>
+      <nav class="nav"><a href="#program">Мероприятия</a><a href="#parents">Родителям</a></nav><a class="menu-buy nav-buy" href="#ticketForm" aria-current="location">Купить билет</a>
+
+    </div>
+  </header>
+  <main id="top">
+    <section class="hero">
+      <div class="hero-content">
+        <div class="hero-copy">
+          <h1 class="ornate-title">Омск —<br>новогодняя<br>столица<span class="subline">для детей и их родителей</span>
+          </h1>
+          <p class="hero-description">Омск становится Новогодней столицей России — и приглашает маленьких мечтателей в
+            большое зимнее приключение.</p>
+          <div class="hero-buttons"><a class="btn" href="#parents">Узнай больше <span class="arrow">→</span></a></div>
+        </div>
+      </div>
+    </section>
+    <section class="family" id="parents">
+      <div class="family-ornaments" aria-hidden="true"><span class="family-ornament-wrap family-ornament-wrap-left"><i
+            class="family-gold-thread"></i><img class="family-ornament family-ornament-left"
+            src="assets/embedded/inline-511a531323d857.png"
+            alt=""></span><span class="family-ornament-wrap family-ornament-wrap-right"><i
+            class="family-gold-thread"></i><img class="family-ornament family-ornament-right"
+            src="assets/embedded/inline-9026ac692c3f30.png"
+            alt=""></span></div>
+      <div class="family-box">
+        <div>
+          <div class="tiny-label">Праздник для всей семьи</div>
+          <h2 class="ornate-title">Спокойно<br>взрослым,<br>волшебно детям</h2>
+          <p>Планируйте зимний день в удобном темпе: выбирайте события, берите тёплые вещи и оставляйте время на какао и
+            неспешные прогулки.</p>
+        </div>
+        <div class="family-list">
+          <div class="family-item"><b>01</b><span>Подберите событие по возрасту ребёнка — фильтры в афише помогут
+              сориентироваться.</span></div>
+          <div class="family-item"><b>02</b><span>Для прогулки пригодятся варежки, запасные носки и небольшой перерыв на
+              тепло.</span></div>
+          <div class="family-item"><b>03</b><span>Расписание и условия посещения проверяйте у организаторов перед
+              поездкой.</span></div>
+          <a class="btn" href="#program">Выбрать мероприятие <span class="arrow">→</span></a>
+        </div>
+      </div>
+    </section>
+    <section class="program" id="program">
+      <div class="shell">
+        <div class="program-top">
+          <div class="section-heading">
+            <div class="tiny-label">Декабрь 2026 — январь 2027</div>
+            <h2 class="ornate-title">Мероприятия</h2>
+          </div>
+        </div>
+        <div class="catalog-tools">
+          <div class="type-filters" role="group" aria-label="Фильтр по типу события">
+            <button class="type-filter active" data-kind="all">Все <span id="count-all"></span></button><button
+              class="type-filter" data-kind="theatre">Театры <span id="count-theatre"></span></button><button
+              class="type-filter" data-kind="museum">Музеи <span id="count-museum"></span></button><button
+              class="type-filter" data-kind="library">Библиотеки <span id="count-library"></span></button>
+          </div>
+          <div class="secondary-tools"><div class="age-filters" role="group" aria-label="Фильтр по возрасту"><button class="age-filter active"
+                data-age="all">Все возрасты</button><button class="age-filter" data-age="0+">0+</button><button
+                class="age-filter" data-age="3+">3+</button><button class="age-filter" data-age="6+">6+</button><button
+                class="age-filter" data-age="12+">12+</button></div><button class="age-filter reset-filters" id="resetFilters" type="button">Сбросить фильтры</button><label class="search-box"><span>⌕</span><input id="eventSearch"
+                type="search" placeholder="Найти событие…" aria-label="Найти событие"></label>
+          </div>
+        </div>
+        <p class="results-line" id="resultsLine" aria-live="polite"></p>
+        <div class="event-grid" id="eventGrid"></div>
+        <div class="show-more-wrap"><button class="show-more-btn" id="showMoreEvents" type="button" hidden
+            aria-expanded="false">Показать больше</button></div>
+
+      </div>
+    </section>
+
+
+
+    <section class="ticket-section" id="ticketForm">
+      <div class="shell ticket-shell">
+        <div class="ticket-intro">
+          <div class="tiny-label">Один шаг до праздника</div>
+          <h2 class="ornate-title">Купить<br>билет</h2>
+          <p>Выберите событие и оставьте контакт для оформления. Мы покажем выбранные даты и стоимость.</p>
+        </div>
+        <form class="ticket-form" id="buyForm">
+          <div class="form-kicker">Заявка на билет</div>
+          <label class="field field-wide">Мероприятие<select id="ticketEvent" name="event" required><option value="">Выберите мероприятие</option></select></label>
+          <button class="btn submit-ticket" type="submit">Купить билет <span class="arrow">→</span></button>
+          <p class="form-disclaimer">Вы перейдете на официальный сайт организатора для покупки билетов</p>
+          <p class="form-success" id="formSuccess" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+  <footer class="footer">
+    <h2 class="ornate-title">До встречи<br>в новогодней сказке!</h2>
+    <nav class="footer-nav" aria-label="Навигация внизу страницы"><a href="#program">Мероприятия</a><a
+        href="#parents">Родителям</a></nav>
+    <div class="footer-resources">
+      <div class="resource-group">
+        <div class="org-logo-grid"><a class="org-logo-card " href="https://arlekin-omsk.ru/repertoire" target="_blank"
+            rel="noopener noreferrer" aria-label="Открыть официальный сайт: Театр «Арлекин»"
+            title="Театр «Арлекин»"><img
+              src="assets/embedded/inline-d98aada6b2cd9b.svg"
+              alt="Логотип — Театр «Арлекин»"><span>Театр «Арлекин»</span></a><a class="org-logo-card "
+            href="https://galerka-omsk.ru/" target="_blank" rel="noopener noreferrer"
+            aria-label="Открыть официальный сайт: Театр «Галёрка»" title="Театр «Галёрка»"><img
+              src="assets/embedded/inline-3a0f2aa6a8c8bf.png"
+              alt="Логотип — Театр «Галёрка»"><span>Театр «Галёрка»</span></a><a class="org-logo-card "
+            href="https://5ththeatreomsk.ru/" target="_blank" rel="noopener noreferrer"
+            aria-label="Открыть официальный сайт: Пятый театр" title="Пятый театр"><img
+              src="assets/embedded/inline-36d193b6795c08.png"
+              alt="Логотип — Пятый театр"><span>Пятый театр</span></a><a class="org-logo-card logo-dark"
+            href="https://www.muzteatr-omsk.ru/" target="_blank" rel="noopener noreferrer"
+            aria-label="Открыть официальный сайт: Музыкальный театр" title="Музыкальный театр"><img
+              src="assets/embedded/inline-deb58e1a7e337f.svg"
+              alt="Логотип — Музыкальный театр"><span>Музыкальный театр</span></a><a class="org-logo-card logo-dark"
+            href="https://tuzomsk.ru/" target="_blank" rel="noopener noreferrer"
+            aria-label="Открыть официальный сайт: ТЮЗ" title="ТЮЗ"><img
+              src="assets/embedded/inline-3c479967eecbd5.svg"
+              alt="Логотип — ТЮЗ"><span>ТЮЗ</span></a><a class="org-logo-card logo-square"
+            href="https://vk.ru/tretiykrug" target="_blank" rel="noopener noreferrer"
+            aria-label="Открыть официальный сайт: Театр «Третий круг»" title="Театр «Третий круг»"><img
+              src="assets/embedded/inline-35852597d94a0c.jpg"
+              alt="Логотип — Театр «Третий круг»"><span>Театр «Третий круг»</span></a><a class="org-logo-card logo-dark"
+            href="https://www.ermolaeva.ru/" target="_blank" rel="noopener noreferrer"
+            aria-label="Открыть официальный сайт: Драматический театр имени Л. И. Ермолаевой"
+            title="Драматический театр имени Л. И. Ермолаевой"><img
+              src="assets/performance/ermolaeva-logo.svg"
+              alt="Логотип — Драматический театр имени Л. И. Ермолаевой"><span>Драматический театр имени Л. И. Ермолаевой</span></a><a class="org-logo-card "
+            href="https://vrubel.ru/" target="_blank" rel="noopener noreferrer"
+            aria-label="Открыть официальный сайт: Музей Врубеля" title="Музей Врубеля"><img
+              src="assets/embedded/inline-54782b9a18e9b3.png"
+              alt="Логотип — Музей Врубеля"><span>Музей Врубеля</span></a><a class="org-logo-card "
+            href="https://xn--80adriblnaxbaeil.xn--p1ai/" target="_blank" rel="noopener noreferrer"
+            aria-label="Открыть официальный сайт: Музей «Искусство Омска»" title="Музей «Искусство Омска»"><img
+              src="assets/embedded/inline-0b64855786f0a9.png"
+              alt="Логотип — Музей «Искусство Омска»"><span>Музей «Искусство Омска»</span></a></div>
+      </div>
+      <p class="footer-disclaimer">Продажа билетов осуществляется на официальных сайтах организаторов. Сервис носит информационный характер.</p>
+    </div>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Наверх" type="button">↑</button>
+  <script>
+    const events = [{"kind":"theatre","title":"«Королева снегов»","age":"6+","ages":["school","older"],"dates":"18–19, 23–25 и 28–29 декабря; 3–4 и 7 января","time":"10:00, 11:00, 13:00, 14:00, 15:30, 16:00 и 17:00","place":"«Арлекин», большой зал · пр. Карла Маркса, 41А","price":"450–900 ₽","desc":"Новогодняя программа: спектакль по Андерсену и интерактив с Дедом Морозом и Снегурочкой.","note":"На декабрьские показы билеты разобраны; в исходной афише указаны места на 3, 4 и 7 января.","alert":true,"link":"https://arlekin-omsk.ru","action":"Касса театра","phone":"","booking":"","ticketUrl":"https://arlekin-omsk.ru/performance/new-year/koroleva-snegov?ysclid=my1nwyzww0774058015","imageSrc":"assets/performance/queen-snow.jpg"},{"kind":"theatre","title":"«Двенадцать месяцев»","age":"0+","ages":["baby","school","older"],"dates":"20–22 декабря; 5–6 и 9–10 января","time":"10:00, 11:00, 13:00, 14:00, 15:30 и 17:00","place":"«Арлекин», большой зал","price":"450–900 ₽","desc":"Зимняя сказка на большой сцене.","note":"","alert":"","link":"https://arlekin-omsk.ru","action":"Касса театра","phone":"","booking":"","ticketUrl":"https://arlekin-omsk.ru/performance/new-year/dvenadcat-mesyacev","imageSrc":"assets/performance/twelve-months.jpg"},{"kind":"theatre","title":"«Подарок тётушки Зимы»","age":"0+","ages":["baby"],"dates":"19–31 декабря; 2–10 января","time":"10:00, 12:30, 15:30 и 17:30","place":"«Арлекин», зал для самых маленьких","price":"500–750 ₽","desc":"Спектакль для первого знакомства малыша с театром.","note":"","alert":"","link":"https://arlekin-omsk.ru","action":"Касса театра","phone":"","booking":"","ticketUrl":"https://arlekin-omsk.ru/performance/new-year/podarok-tetushki-zimy","imageSrc":"assets/performance/gift-winter.jpg"},{"kind":"theatre","title":"«Приключения снежных человечков»","age":"0+","ages":["baby"],"dates":"19–20, 25–29 и 31 декабря; 2–10 января","time":"10:30, 11:30, 13:30, 14:00 и 16:30","place":"«Арлекин»","price":"450–900 ₽","desc":"Новогоднее приключение для маленьких зрителей.","note":"","alert":"","link":"https://arlekin-omsk.ru","action":"Касса театра","phone":"","booking":"","ticketUrl":"https://arlekin-omsk.ru/performance/new-year/priklyucheniya-snezhnykh-chelovechkov","imageSrc":"assets/performance/snowmen.jpg"},{"kind":"theatre","title":"«Красавица и Чудовище»","age":"0+","ages":["baby","school","older"],"dates":"2 января","time":"14:00 и 17:00","place":"«Арлекин», большой зал","price":"500–900 ₽","desc":"Новогодняя версия известной сказки.","note":"","alert":"","link":"https://arlekin-omsk.ru","action":"Касса театра","phone":"","booking":"","ticketUrl":"https://arlekin-omsk.ru/performance/new-year/krasavica-i-chudovische","imageSrc":"assets/performance/beauty-beast.jpg"},{"kind":"theatre","title":"«Красавица и Чудовище» — для взрослых","age":"12+","ages":["12+"],"dates":"31 декабря","time":"18:00","place":"«Арлекин», большой зал","price":"900–2000 ₽","desc":"Новогодняя версия спектакля для взрослых. Перед спектаклем — интерактивное представление с Дедом Морозом и Снегурочкой.","note":"","alert":"","link":"https://arlekin-omsk.ru/performance/new-year/krasavica-i-chudovische-versiya-novyy-god","ticketUrl":"https://arlekin-omsk.ru/performance/new-year/krasavica-i-chudovische-versiya-novyy-god","action":"Купить билет","phone":"","booking":"","imageSrc":"assets/performance/beauty-adult.jpg","displayTitle":"«Красавица и Чудовище»"},{"kind":"theatre","title":"«Белая, белая сказка»","age":"0+","ages":["baby","school","older"],"dates":"19–31 декабря; 2–10 января","time":"10:00, 13:00, 16:00 и 18:00","place":"«Арлекин», малый зал","price":"500–750 ₽","desc":"Зимняя сказка на малой сцене.","note":"","alert":"","link":"https://arlekin-omsk.ru","action":"Касса театра","phone":"","booking":"","ticketUrl":"https://arlekin-omsk.ru/performance/new-year/belaya-belaya-skazka","imageSrc":"assets/performance/white-tale.jpg"},{"kind":"theatre","title":"«Конёк-Горбунок»","age":"6+","ages":["school","older"],"dates":"19–20, 22–27 и 29–30 декабря; 2–10 января","time":"10:00, 13:00 и 16:00","place":"«Галёрка»","price":"от 400 ₽","desc":"Театральная сказка для детей и родителей.","note":"","alert":"","link":"","action":"","phone":"","booking":"","ticketUrl":"https://galerka-omsk.ru/spectacle/konyok-gorbunok/","imageSrc":"assets/performance/konok-gorbunok.jpg"},{"kind":"theatre","title":"«Ох уж эта Баба-яга, или Новый год близко»","age":"6+","ages":["school","older"],"dates":"19–20, 26–27 и 29–31 декабря; 2–8 и 10 января","time":"10:00, 13:00 и 16:00","place":"«Галёрка»","price":"1 150–1 300 ₽","desc":"Новогодняя история с Бабой-ягой.","note":"","alert":"","link":"","action":"","phone":"","booking":"","ticketUrl":"https://galerka-omsk.ru/spectacle/%d0%be%d1%85-%d1%83%d0%b6-%d1%8d%d1%82%d0%b0-%d0%b1%d0%b0%d0%b1%d0%b0-%d1%8f%d0%b3%d0%b0-%d0%b8%d0%bb%d0%b8-%d0%bd%d0%be%d0%b2%d1%8b%d0%b9-%d0%b3%d0%be%d0%b4-%d0%b1%d0%bb%d0%b8%d0%b7%d0%ba%d0%be/","imageSrc":"assets/performance/baba-yaga.jpg"},{"kind":"theatre","title":"«Летучий корабль»","age":"6+","ages":["school","older"],"dates":"25–26 декабря; показы идут до 10 января","time":"11:00 и 15:00","place":"Музыкальный театр","price":"400–1000 ₽","desc":"Музыкальная сказка на новогодних каникулах.","note":"","alert":"","link":"","action":"","phone":"","booking":"","ticketUrl":"https://www.muzteatr-omsk.ru/repertoires/letuchij-korabl/?ysclid=my1qbpg9j5768824144","imageSrc":"assets/performance/flying-ship.jpg"},{"kind":"theatre","title":"«Королевство кривых зеркал»","age":"6+","ages":["school","older"],"dates":"19–30 декабря","time":"11:00 и 14:00","place":"ТЮЗ · пр. Карла Маркса, 4В","price":"от 500 ₽","desc":"Сказочное приключение на сцене ТЮЗа.","note":"","alert":"","link":"","action":"","phone":"","booking":"","ticketUrl":"https://tuzomsk.ru/performances/korolevstvo-krivyh-zerkal/?ysclid=my1qcuan3s550699353","imageSrc":"assets/performance/crooked-mirrors.jpg"},{"kind":"theatre","title":"«Подарок для солнышка»","age":"0+","ages":["baby","school","older"],"dates":"29–31 декабря; 2–3 января","time":"Базово: 14:00 и 17:00; 30–31.12 — также указаны 10:00, 11:00, 13:00 и 14:00; 02.01 — 11:00, 14:00 и 17:00","place":"Молодёжный театр «Третий круг»","price":"900 ₽","desc":"Зимняя сказка для самых маленьких.","note":"Расписание на 30–31 декабря приведено в исходном списке неоднозначно — подтвердите сеанс у театра.","alert":true,"link":"","action":"","phone":"","booking":"","ticketUrl":"https://afisha.yandex.ru/omsk/theatre_show/podarok-dlia-solnyshka-tretii-krug?utm_campaign=MSCAMP-60_%5BAF-PT%5D_%7BWS%3AS%7D_RU-225_goal-REV_Category-%D0%A2%D0%B5%D0%B0%D1%82%D1%80-%D0%AF%D0%B4%D1%80%D0%BE%2F%2F%D0%A2%D0%BE%D0%B2%D0%B0%D1%80%D0%BD%D0%B0%D1%8F-%D0%A0%D0%B5%D0%B3%D0%B8%D0%BE%D0%BD%D1%8B_AT-comp-exact%7C713774213&utm_content=INTid%7C01000000205791485604_205791485604%7Ccid%7C713774213%7Cgid%7C5791485604%7Caid%7C1919227719503039079%7Cpos%7Cdynamic_places1%7Csrc%7Csearch_yandex.ru%7Cdvc%7Cdesktop%7Cevid&utm_medium=paid_performance&utm_source=direct_search&utm_term=---autotargeting&yclid=8799392830309007359","imageSrc":"assets/performance/gift-sunshine.png"},{"kind":"theatre","title":"«Снежность»","age":"0+","ages":["baby","school","older"],"dates":"30–31 декабря; 2–3 января","time":"Обычно 14:00; 31.12 — 10:00 и 13:00; 02–03.01 — 11:00","place":"«Мастерская сказок» театра «Третий круг»","price":"1000 ₽","desc":"Премьерный бэби-спектакль.","note":"","alert":"","link":"","action":"","phone":"","booking":"","ticketUrl":"https://afisha.yandex.ru/omsk/theatre_show/snezhnost-masterskaia-skazok?yclid=12234702182272204799","imageSrc":"assets/performance/snownost-user.png"},{"kind":"theatre","title":"«Морозко»","age":"6+","ages":["school","older"],"dates":"24–25 декабря","time":"24 декабря — 11:00 и 14:00; 25 декабря — 11:00","place":"Пятый театр · основная сцена","price":"от 500 ₽","desc":"Светлая сказка по пьесе Анны Богачёвой. Продолжительность — 1 час, без антракта.","note":"На 24 декабря билеты проданы; на 25 декабря в афише доступен показ в 11:00.","alert":"","link":"https://5ththeatreomsk.ru/morozko/","action":"Купить билет","phone":"","booking":"","ticketUrl":"https://5ththeatreomsk.ru/morozko/","imageSrc":"assets/performance/morozko.jpg"},{"kind":"theatre","title":"«Волшебный мешок Деда Мороза»","age":"6+","ages":["school","older"],"dates":"19 и 26 декабря; 27 декабря; 3–6 января","time":"11:00 и 14:00","place":"Драматический театр имени Л. И. Ермолаевой","price":"от 800 ₽","desc":"Новогодняя хай-тек история по пьесе А. Щипанова. Продолжительность — 50 минут.","note":"","alert":"","link":"https://www.ermolaeva.ru/performances/619","action":"Купить билет","phone":"","booking":"","ticketUrl":"https://quicktickets.ru/omsk-teatr-ermolaevoj/e80","imageSrc":"assets/performance/magic-bag-santa.jpg"},{"kind":"theatre","title":"«Снежная королева»","age":"6+","ages":["school","older"],"dates":"23–24 и 27–28 декабря; 30–31 декабря; 4–5 января","time":"12:00 и 15:00","place":"Драматический театр имени Л. И. Ермолаевой","price":"от 500 ₽","desc":"Волшебная история о дружбе, любви и верности. Продолжительность — 60 минут.","note":"","alert":"","link":"https://www.ermolaeva.ru/performances/549","action":"Купить билет","phone":"","booking":"","ticketUrl":"https://quicktickets.ru/omsk-teatr-ermolaevoj/e34","imageSrc":"assets/performance/snow-queen-ermolaeva.jpg"},{"kind":"theatre","title":"«Новый год для малышей»","age":"0+","ages":["baby"],"dates":"25 и 29 декабря; 4 и 8 января","time":"10:00 и 11:30","place":"Драматический театр имени Л. И. Ермолаевой","price":"от 800 ₽","desc":"Спектакль-праздник для самых маленьких. Продолжительность — 30 минут. Рекомендуется детям от 2 до 5 лет.","note":"","alert":"","link":"https://www.ermolaeva.ru/performances/571","action":"Купить билет","phone":"","booking":"","ticketUrl":"https://quicktickets.ru/omsk-teatr-ermolaevoj/e37","imageSrc":"assets/performance/new-year-toddlers-ermolaeva.jpg"},{"kind":"museum","title":"Выставка «ПодЕЛЬники-8»","age":"0+","ages":["baby","school","older"],"dates":"19 декабря — 31 января","time":"Вт–вс, 10:00–19:00","place":"Музей «Искусство Омска»","price":"210–300 ₽","desc":"Авторские ёлки, праздничные игрушки и украшения ручной работы.","note":"","alert":"","link":"","action":"","phone":"","booking":"","ticketUrl":"https://xn--80adriblnaxbaeil.xn--p1ai/product/%D0%BF%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D0%BA%D0%B8-8-%D0%B2%D1%8B%D1%81%D1%82%D0%B0%D0%B2%D0%BA%D0%B0-%D0%B0%D0%B2%D1%82%D0%BE%D1%80%D1%81%D0%BA%D0%BE%D0%B9-%D1%91%D0%BB%D0%BA%D0%B8-0/","imageSrc":"assets/performance/podelniki-8.jpg"},{"kind":"museum","title":"Выставка «Зимние мотивы»","age":"0+","ages":["baby","school","older"],"dates":"С 15 декабря","time":"10:00–19:00; касса до 18:00; выходной — понедельник","place":"Музей имени М. А. Врубеля","price":"500–600 ₽","desc":"Зимние пейзажи Генриха Флокенгауза и Юлиана Фалата из коллекции музея.","note":"","alert":"","link":"https://vrubel.ru/exhibition/zimnie-motivy-vzglyad-dvuh-masterov/","action":"Купить билет","phone":"","booking":"","ticketUrl":"https://vrubel.ru/ticket/","imageSrc":"assets/performance/winter-motifs-vrubel.jpg"},{"kind":"library","title":"«Сказочная почта Деда Мороза»","age":"0+","ages":["baby","school","older"],"dates":"До 26 декабря","time":"с 9:00 до 18:00","place":"Любая библиотека г. Омска","price":"Бесплатно","desc":"Принесите письмо в библиотеку и получите ответ в красочном конверте — или отправьте электронно.","note":"","alert":"","link":"https://libraryomsk.ru/pdm","action":"Отправить письмо онлайн","phone":"","booking":""}];
+    const kindNames = {theatre: 'Театр', museum: 'Музей', library: 'Библиотека'};
+    const cardArt = {"«Королева снегов»":"queen-snow","«Двенадцать месяцев»":"twelve-months","«Подарок тётушки Зимы»":"aunt-winter","«Приключения снежных человечков»":"snowmen-adventure","«Белая, белая сказка»":"white-tale","«Конёк-Горбунок»":"konok-gorbunok","«Ох уж эта Баба-яга, или Новый год близко»":"baba-yaga","«Морозко»":"morozko","«Летучий корабль»":"flying-ship","«Королевство кривых зеркал»":"crooked-mirrors","«Подарок для солнышка»":"gift-sunshine","«Снежность»":"sneznost","«Красавица и Чудовище»":"beauty-winter","«Красавица и Чудовище» — для взрослых":"beauty-adult","Открытие выставки «ПодЕЛЬники-8»":"podelniki","Выставка «ПодЕЛЬники-8»":"podelniki","Мастер-класс «Волшебный шар»":"magic-ball","«В гостях у Снегурочки»":"snegurochka-visit","«Те звёзды в небе не погасли»":"christmas-stars","«Мандарины на ёлке»":"mandarins","«Музейная продлёнка»":"museum-club","«Святки: от звезды до воды»":"svyatki","Квест «Три белых коня»":"three-horses","«Сказочная почта Деда Мороза»":"santa-post"};
+    const escapeHtml = s => String(s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
+    const countBy = {all: events.length, theatre: events.filter(e => e.kind === 'theatre').length, museum: events.filter(e => e.kind === 'museum').length, library: events.filter(e => e.kind === 'library').length}; Object.entries(countBy).forEach(([k, v]) => {const el = document.getElementById('count-' + k); if (el) el.textContent = '(' + v + ')'});
+    const grid = document.getElementById('eventGrid'), showMoreButton = document.getElementById('showMoreEvents'), typeButtons = [...document.querySelectorAll('.type-filter')], ageButtons = [...document.querySelectorAll('.age-filter')], search = document.getElementById('eventSearch'), ticketSelect = document.getElementById('ticketEvent'), resetFiltersButton = document.getElementById('resetFilters'); let activeKind = 'all', activeAge = 'all', query = '', visibleCount = 9;
+    function cleanVenue(value) {return String(value).replace(/,?\s*(?:большой зал|малый зал|зал для самых маленьких|детские студии)/gi, '').replace(/\s{2,}/g, ' ').trim();}
+    function cardVenue(value) {return cleanVenue(value).replace(/\s*[·,]\s*(?=(?:ул\.?|улица|пр\.?|проспект|пер\.?|переулок|наб\.?|шоссе|д\.?|корп\.?|лит\.?|\d)).*$/i, '').replace(/\s{2,}/g, ' ').trim();}
+    function timeBadges(value) {
+      const times = [...new Set(String(value).match(/\b(?:[01]?\d|2[0-3]):[0-5]\d\b/g) || [])];
+      if (!times.length) return `<span class="time-note">${escapeHtml(value)}</span>`;
+      return times.map(time => `<span class="time-badge">${escapeHtml(time)}</span>`).join('');
+    }
+    function dateBadges(value) {
+      const months = {'декабря':'дек','декабрь':'дек','января':'янв','январь':'янв','февраля':'фев','февраль':'фев'};
+      const parts = String(value).split(/;\s*/);
+      const badges = [];
+      for (const part of parts) {
+        const match = part.match(/^([\d\s,и–-]+)\s+(декабря|декабрь|января|январь|февраля|февраль)$/i);
+        if (match) {
+          const numbers = match[1].match(/\d+(?:\s*[–-]\s*\d+)?/g) || [];
+          numbers.forEach(day => badges.push(`${day.replace(/\s+/g, '')} ${months[match[2].toLowerCase()]}`));
+        } else {
+          const compact = part.replace(/декабря|декабрь/gi, 'дек').replace(/января|январь/gi, 'янв').replace(/февраля|февраль/gi, 'фев');
+          badges.push(compact);
+        }
+      }
+      return badges.map(date => `<span class="date-badge">${escapeHtml(date)}</span>`).join('');
+    }
+    const eventGroups = {theatre: document.createElement('optgroup'), museum: document.createElement('optgroup'), library: document.createElement('optgroup')};
+    Object.entries(eventGroups).forEach(([kind, group]) => {group.label = ({theatre: 'Театры', museum: 'Музеи', library: 'Библиотеки'})[kind]; ticketSelect.appendChild(group)});
+    events.forEach((e, i) => {const option = document.createElement('option'); option.value = String(i); option.textContent = `${e.displayTitle || e.title} (${e.age}) — ${cleanVenue(e.place)}`; (eventGroups[e.kind] || ticketSelect).appendChild(option)});
+    function card(e) {const phone = e.phone ? `<div class="event-info-row"><b>Телефон</b><span>${escapeHtml(e.phone)}</span></div>` : ''; const booking = e.booking ? `<div class="event-info-row"><b>Запись</b><span>${escapeHtml(e.booking)}</span></div>` : ''; const cost = e.price || 'Стоимость уточнить'; return `<article class="event-card art-${e.kind}"><div class="event-image art-${e.kind} ${cardArt[e.title] || ''}">${e.imageSrc ? `<img src="${escapeHtml(e.imageSrc)}" alt="${escapeHtml(e.title)}" loading="lazy" decoding="async">` : ''}<span class="event-tag">${kindNames[e.kind]}</span></div><div class="event-body"><div class="event-title-row"><h3>${escapeHtml(e.displayTitle || e.title)}</h3><span class="age-pill">${escapeHtml(e.age)}</span></div><p class="event-desc">${escapeHtml(e.desc)}</p><div class="event-info"><div class="event-info-row date-info-row"><b>Даты</b><span class="event-dates">${dateBadges(e.dates)}</span></div><div class="event-info-row time-info-row"><b>Время</b><span class="event-times">${timeBadges(e.time)}</span></div><div class="event-info-row place-info-row"><b>Место</b><span class="event-place"><span class="place-badge">${escapeHtml(cardVenue(e.place))}</span></span></div>${booking}${phone}</div><div class="event-footer"><span class="event-price">${escapeHtml(cost)}</span><button class="buy-card" type="button" data-buy="${escapeHtml(e.title)}">Купить билет <span>→</span></button></div></div></article>`}
+    function normalizeSearch(value) {return String(value).toLocaleLowerCase('ru-RU').replace(/ё/g, 'е');}
+    function render() {const filtered = events.filter(e => (activeKind === 'all' || e.kind === activeKind) && (activeAge === 'all' || e.age === activeAge) && (!query || normalizeSearch([e.title, e.desc, e.place, e.dates].join(' ')).includes(query))); const visible = filtered.slice(0, visibleCount); grid.innerHTML = filtered.length ? visible.map(card).join('') : '<div class="event-empty">По вашему запросу ничего не нашлось. Попробуйте изменить фильтры.</div>'; document.getElementById('resultsLine').textContent = `Показано: ${Math.min(visibleCount, filtered.length)} из ${filtered.length} событий`; showMoreButton.hidden = filtered.length <= 9; showMoreButton.textContent = visibleCount >= filtered.length ? 'Скрыть' : 'Показать больше'; showMoreButton.setAttribute('aria-expanded', String(visibleCount >= filtered.length)); grid.querySelectorAll('[data-buy]').forEach(btn => btn.addEventListener('click', () => selectEvent(btn.dataset.buy, true)));}
+    typeButtons.forEach(btn => btn.addEventListener('click', () => {activeKind = btn.dataset.kind; visibleCount = 9; typeButtons.forEach(b => b.classList.toggle('active', b === btn)); render()})); ageButtons.forEach(btn => btn.addEventListener('click', () => {activeAge = btn.dataset.age; visibleCount = 9; ageButtons.forEach(b => b.classList.toggle('active', b === btn)); render()})); search.addEventListener('input', () => {query = normalizeSearch(search.value.trim()); visibleCount = 9; render()}); resetFiltersButton.addEventListener('click', () => {activeKind = 'all'; activeAge = 'all'; query = ''; visibleCount = 9; search.value = ''; typeButtons.forEach(b => b.classList.toggle('active', b.dataset.kind === 'all')); ageButtons.forEach(b => b.classList.toggle('active', b.dataset.age === 'all')); render()}); showMoreButton.addEventListener('click', () => {const filtered = events.filter(e => (activeKind === 'all' || e.kind === activeKind) && (activeAge === 'all' || e.age === activeAge) && (!query || normalizeSearch([e.title, e.desc, e.place, e.dates].join(' ')).includes(query))); visibleCount = visibleCount >= filtered.length ? 9 : Math.min(visibleCount + 9, filtered.length); render()});
+    function selectEvent(title, scroll) {const index = events.findIndex(e => e.title === title); if (index < 0) return; ticketSelect.value = String(index); if (scroll) document.getElementById('ticketForm').scrollIntoView({behavior: 'smooth', block: 'start'});} render();
+
+    const buyForm = document.getElementById('buyForm');
+    buyForm.addEventListener('submit', event => {event.preventDefault(); const selected = events[Number(ticketSelect.value)]; const target = selected && (selected.ticketUrl || selected.link); if (target && /^https:\/\//i.test(target)) {const link = document.createElement('a'); link.href = target; link.target = '_blank'; link.rel = 'noopener noreferrer'; link.style.display = 'none'; document.body.appendChild(link); link.click(); link.remove(); return;} const status = document.getElementById('formSuccess'); status.textContent = 'Для этого мероприятия ссылка на покупку не указана. Перейдите на официальный сайт организатора из карточки.'; status.style.display = 'block';});
+    const snowLayer = document.getElementById('snowLayer'); for (let i = 0; i < 55; i++) {const f = document.createElement('i'); f.className = 'flake'; f.style.setProperty('--x', Math.random() * 100 + 'vw'); f.style.setProperty('--size', (2 + Math.random() * 5) + 'px'); f.style.setProperty('--op', (0.22 + Math.random() * 0.6).toFixed(2)); f.style.setProperty('--duration', (10 + Math.random() * 17) + 's'); f.style.setProperty('--delay', (-Math.random() * 28) + 's'); f.style.setProperty('--drift', (-55 + Math.random() * 110) + 'px'); snowLayer.appendChild(f)}
+    const toTop = document.getElementById('toTop'); window.addEventListener('scroll', () => toTop.classList.toggle('show', window.scrollY > 500)); toTop.addEventListener('click', () => window.scrollTo({top: 0, behavior: 'smooth'}));
+
+    (() => {const ticket = document.getElementById('ticketForm'), family = document.getElementById('parents'); if (!ticket || !family) return; const syncTicketHeight = () => {ticket.style.minHeight = family.offsetHeight + 'px'}; syncTicketHeight(); window.addEventListener('resize', syncTicketHeight); window.addEventListener('load', syncTicketHeight); if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncTicketHeight)})();
+    (() => {const prog = document.getElementById('program'), line = document.getElementById('resultsLine'); if (!prog || !line) return; const syncFade = () => {const sec = prog.getBoundingClientRect(); const h = Math.round(line.getBoundingClientRect().bottom - sec.top); if (h > 160) prog.style.setProperty('--fade-h', h + 'px')}; syncFade(); window.addEventListener('resize', syncFade); window.addEventListener('load', syncFade); if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncFade); if ('ResizeObserver' in window) new ResizeObserver(syncFade).observe(prog)})();
+
+  </script>
+
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+</body>
+
+</html>
+</body>
+
+</html>
