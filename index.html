@@ -1432,9 +1432,89 @@
     .catalog-tools .search-box {
       margin-left: auto !important;
       flex: 0 1 185px !important;
-      min-width: 150px !important;
+      min-width: 130px !important;
       width: auto !important;
       height: 38px !important
+    }
+
+    /* Narrower desktops: keep every filter and the search on a single line. */
+    @media(min-width:801px) and (max-width:1239px) {
+      .catalog-tools {
+        padding: 15px 10px !important;
+        gap: 3px !important
+      }
+
+      .catalog-tools .type-filters,
+      .catalog-tools .age-filters {
+        gap: 2px !important
+      }
+
+      .catalog-tools .type-filter,
+      .catalog-tools .age-filter {
+        padding: 8px 4px !important;
+        font-size: 10px !important;
+        letter-spacing: .02em !important
+      }
+
+      .catalog-tools .search-box {
+        flex: 1 1 52px !important;
+        min-width: 0 !important;
+        width: auto !important
+      }
+
+      .catalog-tools .search-box input {
+        font-size: 10.5px !important;
+        padding-inline: 2px !important
+      }
+    }
+
+    /* 649–800px: two tidy rows — all category filters on the first, reset + search on the second, left-aligned. */
+    @media(min-width:649px) and (max-width:800px) {
+      .catalog-tools {
+        padding: 14px !important;
+        gap: 10px !important
+      }
+
+      .catalog-tools .type-filters {
+        flex-wrap: nowrap !important;
+        gap: 5px !important
+      }
+
+      .catalog-tools .age-filters {
+        flex: 0 0 auto !important;
+        width: 100% !important
+      }
+
+      .catalog-tools .type-filter,
+      .catalog-tools .age-filter {
+        padding: 8px 10px !important;
+        font-size: 10.5px !important;
+        letter-spacing: .05em !important;
+        white-space: nowrap
+      }
+
+      .catalog-tools .secondary-tools {
+        display: flex !important;
+        flex-wrap: wrap !important;
+        gap: 10px !important;
+        align-items: center !important
+      }
+
+      .catalog-tools .reset-filters {
+        width: auto !important
+      }
+
+      .catalog-tools .search-box {
+        flex: 1 1 auto !important;
+        min-width: 0 !important;
+        width: auto !important;
+        height: 38px !important;
+        margin-left: 0 !important
+      }
+
+      .catalog-tools .search-box input {
+        font-size: 12px !important
+      }
     }
 
     @media(min-width:1240px) {
@@ -4671,7 +4751,7 @@
     .reset-filters {color:#e3ce96; flex:0 0 auto; width:auto}
     .reset-filters:hover, .reset-filters:focus-visible {border-color:#d9bd7c; color:#fff0bc; background:#203a29}
     .site-head {position:fixed; top:0; left:0; right:0; z-index:44; background:linear-gradient(180deg, #07100df2, #07100dc9 75%, transparent); backdrop-filter:blur(7px); -webkit-backdrop-filter:blur(7px)}
-    @media(max-width:760px) {.reset-filters {justify-self:stretch; width:100%}}
+    @media(max-width:560px) {.reset-filters {justify-self:stretch; width:100%}}
     .nav {font-family:var(--sans)!important; font-size:9px!important; font-weight:800!important; letter-spacing:.12em!important; color:#bca76d!important; text-transform:uppercase; flex-wrap:nowrap!important; white-space:nowrap; width:auto!important; justify-content:flex-end; gap:clamp(7px,2vw,18px)!important}
     .nav a {color:#bca76d; opacity:1; white-space:nowrap}
     .head-inner {flex-wrap:nowrap!important; justify-content:space-between; gap:8px!important}
@@ -4782,6 +4862,139 @@
         grid-row: 2;
         justify-self: center;
         font-size: 11px !important
+      }
+    }
+
+    /* Mobile burger menu: shown under 770px, replaces the inline nav links. */
+    .burger {
+      display: none;
+      position: relative;
+      width: 42px;
+      height: 34px;
+      padding: 0;
+      border: 1px solid #c5a96c66;
+      background: #0a1510;
+      cursor: pointer;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 4px
+    }
+
+    .burger i {
+      display: block;
+      width: 18px;
+      height: 2px;
+      background: #ecd9a4;
+      transition: transform .25s ease, opacity .25s ease
+    }
+
+    .burger.open i:nth-child(1) {
+      transform: translateY(6px) rotate(45deg)
+    }
+
+    .burger.open i:nth-child(2) {
+      opacity: 0
+    }
+
+    .burger.open i:nth-child(3) {
+      transform: translateY(-6px) rotate(-45deg)
+    }
+
+    .mobile-menu {
+      position: absolute;
+      top: calc(100% + 8px);
+      right: clamp(16px, 4vw, 36px);
+      min-width: 220px;
+      display: none;
+      flex-direction: column;
+      padding: 10px;
+      border: 1px solid #c5a96c66;
+      background: linear-gradient(145deg, #12241a, #08110d);
+      box-shadow: 0 18px 44px #000a;
+      z-index: 60
+    }
+
+    .mobile-menu.open {
+      display: flex
+    }
+
+    .mobile-menu a {
+      padding: 12px 14px;
+      color: #ecd9a4;
+      font: 800 12px/1 var(--sans);
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      text-decoration: none;
+      border-bottom: 1px solid #c5a96c2e
+    }
+
+    .mobile-menu a:last-child {
+      border-bottom: 0
+    }
+
+    .mobile-menu a:active,
+    .mobile-menu a:focus-visible {
+      color: #fff0bc;
+      background: #1d3a28
+    }
+
+    @media(max-width:769px) {
+      .head-inner {
+        display: flex !important;
+        justify-content: space-between;
+        align-items: center;
+        gap: 10px
+      }
+
+      .head-inner .nav,
+      .head-inner .nav-buy {
+        display: none !important
+      }
+
+      .burger {
+        display: inline-flex
+      }
+
+      .site-head {
+        height: 64px
+      }
+
+      .site-head .shell {
+        width: calc(100% - 32px)
+      }
+    }
+
+    /* Hero: on screens under 770px center the text and the button. */
+    @media(max-width:769px) {
+      .hero-content {
+        justify-content: center !important;
+        text-align: center
+      }
+
+      .hero-copy {
+        width: 100% !important;
+        max-width: 620px !important;
+        display: flex;
+        flex-direction: column;
+        align-items: center
+      }
+
+      .hero-copy .eyebrow {
+        justify-content: center !important
+      }
+
+      .hero-description {
+        margin-left: auto;
+        margin-right: auto
+      }
+
+      .hero-buttons {
+        justify-content: center
+      }
+
+      .hero-buttons .btn {
+        width: min(280px, 100%)
       }
     }
 
@@ -5092,7 +5305,12 @@
     <div class="shell head-inner">
       <a class="brand" href="#top"><span class="brand-copy">Омск · <span class="brand-year">2027</span></span></a>
       <nav class="nav"><a href="#program">Мероприятия</a><a href="#parents">Родителям</a></nav><a class="menu-buy nav-buy" href="#ticketForm" aria-current="location">Купить билет</a>
-
+      <button class="burger" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="mobileMenu"><i></i><i></i><i></i></button>
+      <nav class="mobile-menu" id="mobileMenu" aria-label="Мобильное меню">
+        <a href="#program">Мероприятия</a>
+        <a href="#parents">Родителям</a>
+        <a href="#ticketForm">Купить билет</a>
+      </nav>
     </div>
   </header>
   <main id="top">
@@ -5280,6 +5498,7 @@
 
     (() => {const ticket = document.getElementById('ticketForm'), family = document.getElementById('parents'); if (!ticket || !family) return; const syncTicketHeight = () => {ticket.style.minHeight = family.offsetHeight + 'px'}; syncTicketHeight(); window.addEventListener('resize', syncTicketHeight); window.addEventListener('load', syncTicketHeight); if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncTicketHeight)})();
     (() => {const prog = document.getElementById('program'), line = document.getElementById('resultsLine'); if (!prog || !line) return; const syncFade = () => {const sec = prog.getBoundingClientRect(); const h = Math.round(line.getBoundingClientRect().bottom - sec.top); if (h > 160) prog.style.setProperty('--fade-h', h + 'px')}; syncFade(); window.addEventListener('resize', syncFade); window.addEventListener('load', syncFade); if (document.fonts && document.fonts.ready) document.fonts.ready.then(syncFade); if ('ResizeObserver' in window) new ResizeObserver(syncFade).observe(prog)})();
+    (() => {const burger = document.getElementById('burgerBtn'), menu = document.getElementById('mobileMenu'); if (!burger || !menu) return; const close = () => {menu.classList.remove('open'); burger.classList.remove('open'); burger.setAttribute('aria-expanded', 'false')}; burger.addEventListener('click', () => {const open = !menu.classList.contains('open'); menu.classList.toggle('open', open); burger.classList.toggle('open', open); burger.setAttribute('aria-expanded', String(open))}); menu.addEventListener('click', e => {if (e.target.tagName === 'A') close()}); document.addEventListener('click', e => {if (!menu.contains(e.target) && !burger.contains(e.target)) close()}); window.addEventListener('resize', () => {if (window.innerWidth > 769) close()})})();
 
   </script>
 
